@@ -1,0 +1,968 @@
+[
+  {
+    "slug": "klaviyo",
+    "name": "Klaviyo",
+    "sourceUrl": "https://www.klaviyo.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "mailchimp",
+    "name": "Mailchimp",
+    "sourceUrl": "https://mailchimp.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "mailerlite",
+    "name": "MailerLite",
+    "sourceUrl": "https://www.mailerlite.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "brevo",
+    "name": "Brevo",
+    "sourceUrl": "https://www.brevo.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "emailoctopus",
+    "name": "EmailOctopus",
+    "sourceUrl": "https://emailoctopus.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "beehiiv",
+    "name": "beehiiv",
+    "sourceUrl": "https://www.beehiiv.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "activecampaign",
+    "name": "ActiveCampaign",
+    "sourceUrl": "https://www.activecampaign.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "omnisend",
+    "name": "Omnisend",
+    "sourceUrl": "https://www.omnisend.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "aweber",
+    "name": "AWeber",
+    "sourceUrl": "https://www.aweber.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "getresponse",
+    "name": "GetResponse",
+    "sourceUrl": "https://www.getresponse.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "moosend",
+    "name": "Moosend",
+    "sourceUrl": "https://moosend.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "sender",
+    "name": "Sender",
+    "sourceUrl": "https://www.sender.net/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "customer-io",
+    "name": "Customer.io",
+    "sourceUrl": "https://customer.io/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "loops",
+    "name": "Loops",
+    "sourceUrl": "https://loops.so/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "drip",
+    "name": "Drip",
+    "sourceUrl": "https://www.drip.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "bento",
+    "name": "Bento",
+    "sourceUrl": "https://bentonow.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "buttondown",
+    "name": "Buttondown",
+    "sourceUrl": "https://buttondown.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "ghost-pro",
+    "name": "Ghost(Pro)",
+    "sourceUrl": "https://ghost.org/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "userlist",
+    "name": "Userlist",
+    "sourceUrl": "https://userlist.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "mailcoach",
+    "name": "Mailcoach",
+    "sourceUrl": "https://www.mailcoach.app/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "flodesk",
+    "name": "Flodesk",
+    "sourceUrl": "https://flodesk.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "mailjet",
+    "name": "Mailjet",
+    "sourceUrl": "https://www.mailjet.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "elastic-email",
+    "name": "Elastic Email",
+    "sourceUrl": "https://elasticemail.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "sendy",
+    "name": "Sendy",
+    "sourceUrl": "https://sendy.co/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "listmonk",
+    "name": "listmonk",
+    "sourceUrl": "https://listmonk.app/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "mautic",
+    "name": "Mautic",
+    "sourceUrl": "https://mautic.org/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "keila",
+    "name": "Keila",
+    "sourceUrl": "https://www.keila.io/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "dittofeed",
+    "name": "Dittofeed",
+    "sourceUrl": "https://www.dittofeed.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "plunk",
+    "name": "Plunk",
+    "sourceUrl": "https://www.useplunk.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "novamail",
+    "name": "BillionMail",
+    "sourceUrl": "https://www.billionmail.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "substack",
+    "name": "Substack",
+    "sourceUrl": "https://substack.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "mailercloud",
+    "name": "Mailercloud",
+    "sourceUrl": "https://www.mailercloud.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "benchmark-email",
+    "name": "Benchmark Email",
+    "sourceUrl": "https://www.benchmarkemail.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "verticalresponse",
+    "name": "VerticalResponse",
+    "sourceUrl": "https://verticalresponse.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "emma",
+    "name": "Emma",
+    "sourceUrl": "https://myemma.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "icontact",
+    "name": "iContact",
+    "sourceUrl": "https://www.icontact.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "campaigner",
+    "name": "Campaigner",
+    "sourceUrl": "https://www.campaigner.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "dotdigital",
+    "name": "Dotdigital",
+    "sourceUrl": "https://dotdigital.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "yotpo-email",
+    "name": "Yotpo Email",
+    "sourceUrl": "https://www.yotpo.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "attentive",
+    "name": "Attentive",
+    "sourceUrl": "https://www.attentive.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "privy",
+    "name": "Privy",
+    "sourceUrl": "https://www.privy.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "seguno",
+    "name": "Seguno",
+    "sourceUrl": "https://www.seguno.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "retainful",
+    "name": "Retainful",
+    "sourceUrl": "https://www.retainful.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "sendsonar",
+    "name": "Sendlane",
+    "sourceUrl": "https://www.sendlane.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "iterable",
+    "name": "Iterable",
+    "sourceUrl": "https://iterable.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "braze",
+    "name": "Braze",
+    "sourceUrl": "https://www.braze.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "cordial",
+    "name": "Cordial",
+    "sourceUrl": "https://cordial.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "simon-data",
+    "name": "Simon Data",
+    "sourceUrl": "https://www.simon.ai/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "acoustic",
+    "name": "Acoustic",
+    "sourceUrl": "https://www.acoustic.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "campaign-monitor-edu",
+    "name": "Marigold Grow",
+    "sourceUrl": "https://www.zetaglobal.com/cheetah-digital/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "zeta",
+    "name": "Zeta Global",
+    "sourceUrl": "https://www.zetaglobal.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "blueshift",
+    "name": "Blueshift",
+    "sourceUrl": "https://blueshift.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "moengage",
+    "name": "MoEngage",
+    "sourceUrl": "https://www.moengage.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "clevertap",
+    "name": "CleverTap",
+    "sourceUrl": "https://clevertap.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "insider",
+    "name": "Insider",
+    "sourceUrl": "https://insiderone.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "onesignal-email",
+    "name": "OneSignal Email",
+    "sourceUrl": "https://onesignal.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "resend-audience",
+    "name": "Resend Broadcasts",
+    "sourceUrl": "https://resend.com/login",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "sequenzy",
+    "name": "Plunk Cloud",
+    "sourceUrl": "https://www.useplunk.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "inflektion",
+    "name": "Acelle Mail",
+    "sourceUrl": "https://acellesend.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "mailwizz",
+    "name": "MailWizz",
+    "sourceUrl": "https://www.mailwizz.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "mailster",
+    "name": "Mailster",
+    "sourceUrl": "https://mailster.co/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "fluentcrm",
+    "name": "FluentCRM",
+    "sourceUrl": "https://fluentcrm.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "groundhogg",
+    "name": "Groundhogg",
+    "sourceUrl": "https://groundhogg.io/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "newsletter-plugin",
+    "name": "The Newsletter Plugin",
+    "sourceUrl": "https://www.thenewsletterplugin.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "hubspot-marketing",
+    "name": "HubSpot Marketing Hub",
+    "sourceUrl": "https://www.hubspot.com/products/marketing",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "pardot",
+    "name": "Salesforce Account Engagement",
+    "sourceUrl": "https://www.salesforce.com/marketing/b2b-automation/?bc=OTH",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "ortto",
+    "name": "Ortto",
+    "sourceUrl": "https://ortto.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "autopilot",
+    "name": "User.com",
+    "sourceUrl": "https://www.user.com/en",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "keap",
+    "name": "Keap",
+    "sourceUrl": "https://keap.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "ontraport",
+    "name": "Ontraport",
+    "sourceUrl": "https://ontraport.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "systeme-io",
+    "name": "systeme.io",
+    "sourceUrl": "https://systeme.io/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "kajabi-email",
+    "name": "Kajabi Email",
+    "sourceUrl": "https://www.kajabi.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "podia-email",
+    "name": "Podia Email",
+    "sourceUrl": "https://www.podia.com/email",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "mailer-press",
+    "name": "Paragraph",
+    "sourceUrl": "https://paragraph.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "revue-alt",
+    "name": "Letterdrop",
+    "sourceUrl": "https://letterdrop.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "paved-news",
+    "name": "EmailTooltester",
+    "sourceUrl": "https://www.emailtooltester.com/en/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "letterhead",
+    "name": "Letterhead",
+    "sourceUrl": "https://www.tryletterhead.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "curated",
+    "name": "Curated",
+    "sourceUrl": "https://www.curated.co/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "revue-news",
+    "name": "Publicate",
+    "sourceUrl": "https://publicate.it/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "smore",
+    "name": "Smore",
+    "sourceUrl": "https://www.smore.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "flashing-news",
+    "name": "Mailbrew",
+    "sourceUrl": "https://mailbrew.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "sendx",
+    "name": "SendX",
+    "sourceUrl": "https://www.sendx.io/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "sendpulse",
+    "name": "SendPulse",
+    "sourceUrl": "https://sendpulse.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "bigmailer",
+    "name": "BigMailer",
+    "sourceUrl": "https://www.bigmailer.io/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "emailit",
+    "name": "Emailit",
+    "sourceUrl": "https://emailit.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "email-engine",
+    "name": "EmailEngine",
+    "sourceUrl": "https://emailengine.app/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "sendloop",
+    "name": "Sendloop",
+    "sourceUrl": "https://sendloop.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "zoho-campaigns",
+    "name": "Zoho Campaigns",
+    "sourceUrl": "https://www.zoho.com/campaigns/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "freshmarketer",
+    "name": "Freshmarketer",
+    "sourceUrl": "https://www.freshworks.com/crm/marketing/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "act-on",
+    "name": "Act-On",
+    "sourceUrl": "https://act-on.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "sharpspring",
+    "name": "Constant Contact Lead Gen",
+    "sourceUrl": "https://sharpspring.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "salesmanago",
+    "name": "SALESmanago",
+    "sourceUrl": "https://manago.ai/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "ecomail",
+    "name": "Ecomail",
+    "sourceUrl": "https://ecomail.app/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "mailer-fox",
+    "name": "Smartrmail",
+    "sourceUrl": "https://www.smartrmail.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "shopify-email",
+    "name": "Shopify Email",
+    "sourceUrl": "https://www.shopify.com/email-marketing",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "sender-net",
+    "name": "PushOwl / Brevo",
+    "sourceUrl": "https://www.pushowl.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "optinmonster",
+    "name": "OptinMonster",
+    "sourceUrl": "https://optinmonster.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "klaviyo-alt",
+    "name": "Sendlane Email",
+    "sourceUrl": "https://www.sendlane.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "get-emails",
+    "name": "Rockerbox Email",
+    "sourceUrl": "https://www.rockerbox.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "listrak",
+    "name": "Listrak",
+    "sourceUrl": "https://www.listrak.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "bluecore",
+    "name": "Bluecore",
+    "sourceUrl": "https://www.bluecore.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "exponea",
+    "name": "Ometria",
+    "sourceUrl": "https://ometria.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "sailthru-alt",
+    "name": "Wunderkind",
+    "sourceUrl": "https://www.wunderkind.co/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "voyage",
+    "name": "Postscript",
+    "sourceUrl": "https://postscript.io/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "maropost",
+    "name": "Maropost Marketing",
+    "sourceUrl": "https://maropost.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "mailgun-opt",
+    "name": "Sinch Mailjet",
+    "sourceUrl": "https://sinch.com/products/email/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "sendgrid-mc",
+    "name": "Twilio SendGrid Marketing",
+    "sourceUrl": "https://www.twilio.com/en-us/products/marketing-campaigns",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "cakemail",
+    "name": "Cakemail",
+    "sourceUrl": "https://www.cakemail.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "directmail",
+    "name": "Direct Mail for Mac",
+    "sourceUrl": "https://directmailmac.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "robly",
+    "name": "Robly",
+    "sourceUrl": "https://www.robly.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "email-blaster",
+    "name": "Email Blaster",
+    "sourceUrl": "https://www.emailblasteruk.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "vision6",
+    "name": "Vision6",
+    "sourceUrl": "https://www.vision6.com.au/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "cleverreach",
+    "name": "CleverReach",
+    "sourceUrl": "https://www.cleverreach.com/en/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "rapidmail",
+    "name": "rapidmail",
+    "sourceUrl": "https://www.rapidmail.com/en",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "newsletter2go",
+    "name": "Brevo DE",
+    "sourceUrl": "https://www.brevo.com/de/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "sarbacane",
+    "name": "Mailify (Sarbacane)",
+    "sourceUrl": "https://www.user.com/en",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "acumbamail",
+    "name": "Acumbamail",
+    "sourceUrl": "https://acumbamail.com/en/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "doppler",
+    "name": "Doppler",
+    "sourceUrl": "https://www.fromdoppler.com/en/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "rdstation",
+    "name": "RD Station",
+    "sourceUrl": "https://www.rdstation.com/en/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "laposta",
+    "name": "Laposta",
+    "sourceUrl": "https://www.laposta.nl/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "get-vero",
+    "name": "Vero",
+    "sourceUrl": "https://www.getvero.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "june-email",
+    "name": "June",
+    "sourceUrl": "https://www.june.so/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "sequenzy-io",
+    "name": "Sequenzy",
+    "sourceUrl": "https://www.sequenzy.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "audienceful",
+    "name": "Audienceful",
+    "sourceUrl": "https://www.audienceful.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "beehiiv-alt",
+    "name": "Rasa.io",
+    "sourceUrl": "https://rasa.io/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "paved",
+    "name": "Mailbrew Pro",
+    "sourceUrl": "https://www.paved.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "sparkloop",
+    "name": "SparkLoop",
+    "sourceUrl": "https://sparkloop.app/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "beehiiv-boost",
+    "name": "Stripo",
+    "sourceUrl": "https://stripo.email/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "beefree",
+    "name": "Beefree",
+    "sourceUrl": "https://beefree.io/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "unlayer",
+    "name": "Unlayer",
+    "sourceUrl": "https://unlayer.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "maildoso",
+    "name": "Litmus",
+    "sourceUrl": "https://www.litmus.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "emailonacid",
+    "name": "Email on Acid",
+    "sourceUrl": "https://www.emailonacid.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "reallygoodemails",
+    "name": "Really Good Emails",
+    "sourceUrl": "https://reallygoodemails.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "glockapps",
+    "name": "GlockApps",
+    "sourceUrl": "https://glockapps.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "zerobounce",
+    "name": "ZeroBounce",
+    "sourceUrl": "https://www.zerobounce.net/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "kickbox",
+    "name": "Kickbox",
+    "sourceUrl": "https://kickbox.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "warmup-inbox",
+    "name": "Mailreach",
+    "sourceUrl": "https://www.mailreach.co/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  },
+  {
+    "slug": "warmy",
+    "name": "Warmy.io",
+    "sourceUrl": "https://www.warmy.io/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot"
+  }
+]

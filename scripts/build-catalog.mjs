@@ -1,0 +1,406 @@
+import fs from "node:fs";
+import path from "node:path";
+
+const live = JSON.parse(fs.readFileSync("/tmp/ld2-data/live.json", "utf8"));
+const manifest = JSON.parse(fs.readFileSync("src/data/media-manifest.json", "utf8"));
+const publicDir = path.resolve("public");
+
+function decodeEntities(s = "") {
+  return s
+    .replace(/&amp;/g, "&")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;|&apos;/g, "'")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+const verifiedModels = {
+  klaviyo: {
+    basis: "sub-tier",
+    planName: "Email (base)",
+    annualMonthlyUsd: 20,
+    monthlyUsd: 20,
+    baseSubs: 500,
+    baseEmails: 5000,
+    sendCapMultiplier: 10,
+    freeTierNote: "Free: 250 active profiles / 500 emails/mo",
+    scaleNote: "Published entry verified; scales by active profiles (SMS billed separately). Est. curve beyond base.",
+    exactScaling: false,
+    priceSourceUrl: "https://www.klaviyo.com/pricing",
+  },
+  mailchimp: {
+    basis: "sub-tier",
+    planName: "Standard",
+    annualMonthlyUsd: 20,
+    monthlyUsd: 20,
+    baseSubs: 500,
+    baseEmails: 6000,
+    sendCapMultiplier: 12,
+    freeTierNote: "Basic Free tier available; 14-day Standard trial",
+    scaleNote: "Published 0-500 contacts entry (15% promo noted on 10k+ contacts). Est. curve beyond base.",
+    exactScaling: false,
+    priceSourceUrl: "https://mailchimp.com/pricing/marketing/",
+  },
+  mailerlite: {
+    basis: "sub-tier",
+    planName: "Comfort",
+    annualMonthlyUsd: 10.8,
+    monthlyUsd: 12,
+    baseSubs: 500,
+    baseEmails: 0,
+    sendCapMultiplier: 0,
+    freeTierNote: "Free: 250 subscribers / 500 emails/mo",
+    scaleNote: "Comfort $10.80/mo annual ($12 monthly); Power $22.50/mo annual ($25 monthly, unlimited emails). Est. curve beyond base.",
+    exactScaling: false,
+    priceSourceUrl: "https://www.mailerlite.com/pricing",
+  },
+  brevo: {
+    basis: "send-tier",
+    planName: "Starter (unlimited contacts)",
+    annualMonthlyUsd: 8.08,
+    monthlyUsd: 9,
+    baseSubs: 0,
+    baseEmails: 5000,
+    sendCapMultiplier: 0,
+    freeTierNote: "Free forever (unlimited contacts, daily cap)",
+    scaleNote: "Starter from 5k emails/mo; Standard $16.17/mo annual; Pro $449.08/mo from 150k emails. Est. curve beyond base.",
+    exactScaling: false,
+    priceSourceUrl: "https://www.brevo.com/pricing/",
+  },
+  emailoctopus: {
+    basis: "sub-tier",
+    planName: "Pro",
+    annualMonthlyUsd: 9,
+    monthlyUsd: 12,
+    baseSubs: 500,
+    baseEmails: 10000,
+    sendCapMultiplier: 20,
+    freeTierNote: "Free: 2,500 subscribers / 10,000 emails/mo",
+    scaleNote: "Pro $9/mo annual ($12 monthly) at 500 subs; 20% nonprofit discount. Est. curve beyond base.",
+    exactScaling: false,
+    priceSourceUrl: "https://emailoctopus.com/pricing",
+  },
+  beehiiv: {
+    basis: "sub-tier",
+    planName: "Lite",
+    annualMonthlyUsd: 49,
+    monthlyUsd: 49,
+    baseSubs: 1000,
+    baseEmails: 0,
+    sendCapMultiplier: 0,
+    freeTierNote: "Free: up to 1,000 subscribers, unlimited sends",
+    scaleNote: "Lite $49/mo annual (Pro $95/mo annual) at 1,000 subs; unlimited sends. Est. curve beyond base.",
+    exactScaling: false,
+    priceSourceUrl: "https://www.beehiiv.com/pricing",
+  },
+  activecampaign: {
+    basis: "sub-tier",
+    planName: "Starter",
+    annualMonthlyUsd: 15,
+    monthlyUsd: 15,
+    baseSubs: 1000,
+    baseEmails: 10000,
+    sendCapMultiplier: 10,
+    freeTierNote: "No free tier (trial available)",
+    scaleNote: "1k contacts annual: Starter $15, Plus $49, Pro $79, Enterprise $145/mo. Est. curve beyond base.",
+    exactScaling: false,
+    priceSourceUrl: "https://www.activecampaign.com/pricing",
+  },
+  omnisend: {
+    basis: "sub-tier",
+    planName: "Standard",
+    annualMonthlyUsd: 16,
+    monthlyUsd: 16,
+    baseSubs: 500,
+    baseEmails: 6000,
+    sendCapMultiplier: 12,
+    freeTierNote: "Free: 250 contacts / 500 monthly emails",
+    scaleNote: "Regular $48 per 3 mo ($16/mo; $11.20/mo first-3-mo promo); SMS from $0.007. Est. curve beyond base.",
+    exactScaling: false,
+    priceSourceUrl: "https://www.omnisend.com/pricing",
+  },
+  aweber: {
+    basis: "sub-tier",
+    planName: "Lite",
+    annualMonthlyUsd: 12.5,
+    monthlyUsd: 12.5,
+    baseSubs: 500,
+    baseEmails: 5000,
+    sendCapMultiplier: 10,
+    freeTierNote: "Free entry plan + 14-day trial",
+    scaleNote: "Lite $12.50/mo annual (10x sends); Plus $20/mo annual (12x sends). Est. curve beyond base.",
+    exactScaling: false,
+    priceSourceUrl: "https://www.aweber.com/pricing.htm",
+  },
+  getresponse: {
+    basis: "sub-tier",
+    planName: "Starter",
+    annualMonthlyUsd: 15.58,
+    monthlyUsd: 19,
+    baseSubs: 1000,
+    baseEmails: 0,
+    sendCapMultiplier: 0,
+    freeTierNote: "Free trial; unlimited monthly sends on paid",
+    scaleNote: "1k subs: Starter $15.58/mo annual ($19 monthly); Marketer $48.38/mo annual ($59 monthly). Est. curve beyond base.",
+    exactScaling: false,
+    priceSourceUrl: "https://www.getresponse.com/pricing",
+  },
+  moosend: {
+    basis: "sub-tier",
+    planName: "Pro",
+    annualMonthlyUsd: 7,
+    monthlyUsd: 9,
+    baseSubs: 500,
+    baseEmails: 0,
+    sendCapMultiplier: 0,
+    freeTierNote: "Free trial; unlimited email campaigns",
+    scaleNote: "Pro starts $7/mo annual ($9 monthly) for 500 subs, unlimited sends. Est. curve beyond base.",
+    exactScaling: false,
+    priceSourceUrl: "https://moosend.com/pricing/",
+  },
+  sender: {
+    basis: "sub-tier",
+    planName: "Standard",
+    annualMonthlyUsd: 7.2,
+    monthlyUsd: 9,
+    baseSubs: 500,
+    baseEmails: 6000,
+    sendCapMultiplier: 12,
+    freeTierNote: "Free: 2,500 subscribers / 15,000 emails/mo",
+    scaleNote: "Standard $7.20/mo annual ($9 monthly); Pro $12/mo annual ($15 monthly). Est. curve beyond base.",
+    exactScaling: false,
+    priceSourceUrl: "https://www.sender.net/pricing/",
+  },
+  loops: {
+    basis: "sub-tier",
+    planName: "Growth",
+    annualMonthlyUsd: 49,
+    monthlyUsd: 49,
+    baseSubs: 5000,
+    baseEmails: 0,
+    sendCapMultiplier: 0,
+    freeTierNote: "Free: 1,000 contacts / 4,000 sends per 30 days",
+    scaleNote: "Growth $49/mo up to 5,000 contacts, unlimited marketing and transactional sends. Est. curve beyond base.",
+    exactScaling: false,
+    priceSourceUrl: "https://loops.so/pricing",
+  },
+  drip: {
+    basis: "sub-tier",
+    planName: "Email",
+    annualMonthlyUsd: 39,
+    monthlyUsd: 39,
+    baseSubs: 2500,
+    baseEmails: 0,
+    sendCapMultiplier: 0,
+    freeTierNote: "14-day free trial (SMS billed separately)",
+    scaleNote: "Published $39/mo for 1-2,500 people, unlimited email sends; SMS add-on from $39/mo. Est. curve beyond base.",
+    exactScaling: false,
+    priceSourceUrl: "https://www.drip.com/pricing",
+  },
+  bento: {
+    basis: "active-metered",
+    planName: "Marketing Platform",
+    annualMonthlyUsd: 29,
+    monthlyUsd: 29,
+    baseSubs: 5000,
+    baseEmails: 0,
+    sendCapMultiplier: 0,
+    freeTierNote: "30-day free trial (card required)",
+    scaleNote: "Exact published formula: $29/mo up to 5k active users; +$0.01 (5k-50k), +$0.009 (50k-250k), +$0.008 (250k+).",
+    exactScaling: true,
+    priceSourceUrl: "https://bentonow.com/pricing",
+  },
+  "ghost-pro": {
+    basis: "sub-tier",
+    planName: "Starter",
+    annualMonthlyUsd: 15,
+    monthlyUsd: 15,
+    baseSubs: 1000,
+    baseEmails: 0,
+    sendCapMultiplier: 0,
+    freeTierNote: "Free trial; 0% paid membership take rate",
+    scaleNote: "1k members: Starter $15/mo, Publisher $29/mo annual; Business $199/mo (10k members). Est. curve beyond base.",
+    exactScaling: false,
+    priceSourceUrl: "https://ghost.org/pricing/",
+  },
+  flodesk: {
+    basis: "flat-unlimited",
+    planName: "Email (flat rate)",
+    annualMonthlyUsd: 38,
+    monthlyUsd: 46,
+    baseSubs: 0,
+    baseEmails: 0,
+    sendCapMultiplier: 0,
+    freeTierNote: "Free tier available; 14-day trial",
+    scaleNote: "Exact published flat rate: $38/mo billed yearly ($46/mo monthly) for unlimited subscribers & emails.",
+    exactScaling: true,
+    priceSourceUrl: "https://flodesk.com/pricing",
+  },
+  mailjet: {
+    basis: "send-tier",
+    planName: "Essential (unlimited contacts)",
+    annualMonthlyUsd: 17.1,
+    monthlyUsd: 19,
+    baseSubs: 0,
+    baseEmails: 15000,
+    sendCapMultiplier: 0,
+    freeTierNote: "Free: 6,000 emails/mo (1,000 contacts)",
+    scaleNote: "Starter $8.10/mo (8k emails, 2k contacts); Essential $17.10/mo (15k emails, unlimited contacts). Est. curve beyond base.",
+    exactScaling: false,
+    priceSourceUrl: "https://www.mailjet.com/pricing/",
+  },
+  "elastic-email": {
+    basis: "sub-tier",
+    planName: "Starter",
+    annualMonthlyUsd: 29,
+    monthlyUsd: 29,
+    baseSubs: 2500,
+    baseEmails: 37500,
+    sendCapMultiplier: 15,
+    freeTierNote: "Free: 1,000 contacts / 3,000 emails/mo",
+    scaleNote: "Starter $29/mo (Pro $49/mo) for up to 2,500 contacts & 37,500 emails/mo. Est. curve beyond base.",
+    exactScaling: false,
+    priceSourceUrl: "https://elasticemail.com/pricing",
+  },
+  mailcoach: {
+    basis: "send-metered",
+    planName: "Pay-per-send (unlimited contacts)",
+    annualMonthlyUsd: 9.99,
+    monthlyUsd: 9.99,
+    baseSubs: 0,
+    baseEmails: 2000,
+    sendCapMultiplier: 0,
+    freeTierNote: "14-day free trial (BYO provider halves overage)",
+    scaleNote: "Exact published formula: $9.99/mo base (2,000 emails, unlimited contacts) + $0.002/extra email.",
+    exactScaling: true,
+    priceSourceUrl: "https://www.mailcoach.app/pricing",
+  },
+  listmonk: {
+    basis: "free-oss",
+    planName: "Self-hosted OSS",
+    annualMonthlyUsd: 0,
+    monthlyUsd: 0,
+    baseSubs: 0,
+    baseEmails: 0,
+    sendCapMultiplier: 0,
+    freeTierNote: "AGPLv3 license; $0 software fee",
+    scaleNote: "Exact software license cost is $0. VPS hosting, DB ops, and SMTP relay fees billed separately.",
+    exactScaling: true,
+    priceSourceUrl: "https://listmonk.app/",
+  },
+  mautic: {
+    basis: "free-oss",
+    planName: "Self-hosted OSS",
+    annualMonthlyUsd: 0,
+    monthlyUsd: 0,
+    baseSubs: 0,
+    baseEmails: 0,
+    sendCapMultiplier: 0,
+    freeTierNote: "Open-source marketing automation; $0 license",
+    scaleNote: "Exact software license cost is $0. PHP hosting, cron maintenance, and SMTP relay billed separately.",
+    exactScaling: true,
+    priceSourceUrl: "https://mautic.org/",
+  },
+  keila: {
+    basis: "free-oss",
+    planName: "Self-hosted OSS",
+    annualMonthlyUsd: 0,
+    monthlyUsd: 0,
+    baseSubs: 0,
+    baseEmails: 0,
+    sendCapMultiplier: 0,
+    freeTierNote: "Open-source newsletter mailer; $0 license",
+    scaleNote: "Exact software license cost is $0. Self-hosting infrastructure and SMTP provider billed separately.",
+    exactScaling: true,
+    priceSourceUrl: "https://www.keila.io/",
+  },
+  dittofeed: {
+    basis: "free-oss",
+    planName: "Self-hosted OSS",
+    annualMonthlyUsd: 0,
+    monthlyUsd: 0,
+    baseSubs: 0,
+    baseEmails: 0,
+    sendCapMultiplier: 0,
+    freeTierNote: "Open-source customer messaging; $0 license",
+    scaleNote: "Exact software license cost is $0. Cloud hosting and email delivery providers billed separately.",
+    exactScaling: true,
+    priceSourceUrl: "https://www.dittofeed.com/",
+  },
+  plunk: {
+    basis: "free-oss",
+    planName: "Self-hosted OSS",
+    annualMonthlyUsd: 0,
+    monthlyUsd: 0,
+    baseSubs: 0,
+    baseEmails: 0,
+    sendCapMultiplier: 0,
+    freeTierNote: "Open-source email platform; $0 self-hosted license",
+    scaleNote: "Exact self-hosted software license cost is $0. Managed cloud usage and SES/SMTP billed separately.",
+    exactScaling: true,
+    priceSourceUrl: "https://www.useplunk.com/",
+  },
+  novamail: {
+    basis: "free-oss",
+    planName: "Self-hosted OSS (BillionMail)",
+    annualMonthlyUsd: 0,
+    monthlyUsd: 0,
+    baseSubs: 0,
+    baseEmails: 0,
+    sendCapMultiplier: 0,
+    freeTierNote: "Open-source mail server & newsletter tool; $0 license",
+    scaleNote: "Exact software license cost is $0. Server hosting, IP warm-up, and DNS ops billed separately.",
+    exactScaling: true,
+    priceSourceUrl: "https://www.billionmail.com/",
+  },
+};
+
+const catalog = [];
+const credits = [];
+
+for (const raw of live) {
+  const m = manifest[raw.slug];
+  if (!m || !m.preview || !m.logo) continue;
+  if (!fs.existsSync(path.join(publicDir, m.preview))) continue;
+  if (!fs.existsSync(path.join(publicDir, m.logo))) continue;
+
+  const rawTitle = decodeEntities(raw.officialTitle || "").slice(0, 140);
+  const summary =
+    !rawTitle || rawTitle.length < 20 || rawTitle.toLowerCase() === raw.name.toLowerCase()
+      ? `${raw.name} — ${raw.category} platform cataloged in ListDunlin.`
+      : rawTitle;
+  const vp = verifiedModels[raw.slug] ?? null;
+  const item = {
+    slug: raw.slug,
+    name: raw.name,
+    category: raw.category,
+    url: raw.finalUrl || raw.url,
+    pricingUrl: raw.pricingUrl || raw.url,
+    summary,
+    isOss: Boolean(vp && vp.basis === "free-oss"),
+    verifiedAt: "2026-12-20",
+    verifiedPrice: vp,
+  };
+  catalog.push(item);
+  credits.push({
+    slug: raw.slug,
+    name: raw.name,
+    sourceUrl: raw.finalUrl || raw.url,
+    hasLogo: true,
+    previewSource: m.previewSource || "live-screenshot",
+  });
+}
+
+// Sort priced exact/verified models first, then alphabetical
+catalog.sort((a, b) => {
+  const pa = a.verifiedPrice ? (a.verifiedPrice.basis === "free-oss" ? 1 : 0) : 2;
+  const pb = b.verifiedPrice ? (b.verifiedPrice.basis === "free-oss" ? 1 : 0) : 2;
+  if (pa !== pb) return pa - pb;
+  return a.name.localeCompare(b.name);
+});
+
+fs.writeFileSync("src/data/catalog.json", JSON.stringify(catalog, null, 2) + "\n");
+fs.writeFileSync("src/data/media-credits.json", JSON.stringify(credits, null, 2) + "\n");
+console.log(`WROTE catalog.json: ${catalog.length} tools | priced=${catalog.filter((x) => x.verifiedPrice).length} | commercial=${catalog.filter((x) => x.verifiedPrice && !x.isOss).length} | oss=${catalog.filter((x) => x.isOss).length}`);

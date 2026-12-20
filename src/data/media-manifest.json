@@ -1,0 +1,878 @@
+{
+  "kit": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "mailerlite": {
+    "logo": "/media/items/logos/mailerlite.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mailerlite.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "emailoctopus": {
+    "logo": "/media/items/logos/emailoctopus.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/emailoctopus.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mailchimp": {
+    "logo": "/media/items/logos/mailchimp.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mailchimp.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "beehiiv": {
+    "logo": "/media/items/logos/beehiiv.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/beehiiv.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "brevo": {
+    "logo": "/media/items/logos/brevo.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/brevo.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "klaviyo": {
+    "logo": "/media/items/logos/klaviyo.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/klaviyo.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "omnisend": {
+    "logo": "/media/items/logos/omnisend.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/omnisend.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "activecampaign": {
+    "logo": "/media/items/logos/activecampaign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/activecampaign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "getresponse": {
+    "logo": "/media/items/logos/getresponse.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/getresponse.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sender": {
+    "logo": "/media/items/logos/sender.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sender.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "encharge": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "aweber": {
+    "logo": "/media/items/logos/aweber.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/aweber.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "customer-io": {
+    "logo": "/media/items/logos/customer-io.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/customer-io.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "loops": {
+    "logo": "/media/items/logos/loops.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/loops.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "moosend": {
+    "logo": "/media/items/logos/moosend.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/moosend.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "drip": {
+    "logo": "/media/items/logos/drip.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/drip.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bento": {
+    "logo": "/media/items/logos/bento.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/bento.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sendfox": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "mailcoach": {
+    "logo": "/media/items/logos/mailcoach.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mailcoach.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ghost-pro": {
+    "logo": "/media/items/logos/ghost-pro.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/ghost-pro.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "buttondown": {
+    "logo": "/media/items/logos/buttondown.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/buttondown.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "userlist": {
+    "logo": "/media/items/logos/userlist.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/userlist.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "flodesk": {
+    "logo": "/media/items/logos/flodesk.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/flodesk.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mailjet": {
+    "logo": "/media/items/logos/mailjet.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mailjet.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "listmonk": {
+    "logo": "/media/items/logos/listmonk.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/listmonk.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "elastic-email": {
+    "logo": "/media/items/logos/elastic-email.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/elastic-email.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sendy": {
+    "logo": "/media/items/logos/sendy.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sendy.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dittofeed": {
+    "logo": "/media/items/logos/dittofeed.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dittofeed.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "keila": {
+    "logo": "/media/items/logos/keila.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/keila.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "plunk": {
+    "logo": "/media/items/logos/plunk.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/plunk.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mailercloud": {
+    "logo": "/media/items/logos/mailercloud.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mailercloud.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "substack": {
+    "logo": "/media/items/logos/substack.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/substack.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "benchmark-email": {
+    "logo": "/media/items/logos/benchmark-email.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/benchmark-email.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "verticalresponse": {
+    "logo": "/media/items/logos/verticalresponse.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/verticalresponse.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "novamail": {
+    "logo": "/media/items/logos/novamail.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/novamail.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mautic": {
+    "logo": "/media/items/logos/mautic.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/mautic.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "campaigner": {
+    "logo": "/media/items/logos/campaigner.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/campaigner.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "icontact": {
+    "logo": "/media/items/logos/icontact.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/icontact.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "emma": {
+    "logo": "/media/items/logos/emma.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/emma.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "yotpo-email": {
+    "logo": "/media/items/logos/yotpo-email.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/yotpo-email.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dotdigital": {
+    "logo": "/media/items/logos/dotdigital.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dotdigital.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "attentive": {
+    "logo": "/media/items/logos/attentive.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/attentive.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "privy": {
+    "logo": "/media/items/logos/privy.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/privy.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "seguno": {
+    "logo": "/media/items/logos/seguno.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/seguno.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sendsonar": {
+    "logo": "/media/items/logos/sendsonar.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sendsonar.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "retainful": {
+    "logo": "/media/items/logos/retainful.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/retainful.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "iterable": {
+    "logo": "/media/items/logos/iterable.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/iterable.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "braze": {
+    "logo": "/media/items/logos/braze.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/braze.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "acoustic": {
+    "logo": "/media/items/logos/acoustic.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/acoustic.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "simon-data": {
+    "logo": "/media/items/logos/simon-data.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/simon-data.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "campaign-monitor-edu": {
+    "logo": "/media/items/logos/campaign-monitor-edu.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/campaign-monitor-edu.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cordial": {
+    "logo": "/media/items/logos/cordial.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cordial.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zeta": {
+    "logo": "/media/items/logos/zeta.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zeta.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "blueshift": {
+    "logo": "/media/items/logos/blueshift.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/blueshift.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "moengage": {
+    "logo": "/media/items/logos/moengage.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/moengage.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "onesignal-email": {
+    "logo": "/media/items/logos/onesignal-email.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/onesignal-email.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "clevertap": {
+    "logo": "/media/items/logos/clevertap.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/clevertap.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sequenzy": {
+    "logo": "/media/items/logos/sequenzy.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sequenzy.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "resend-audience": {
+    "logo": "/media/items/logos/resend-audience.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/resend-audience.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "insider": {
+    "logo": "/media/items/logos/insider.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/insider.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mailpoet": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "mailwizz": {
+    "logo": "/media/items/logos/mailwizz.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/mailwizz.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mailster": {
+    "logo": "/media/items/logos/mailster.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mailster.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "groundhogg": {
+    "logo": "/media/items/logos/groundhogg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/groundhogg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fluentcrm": {
+    "logo": "/media/items/logos/fluentcrm.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/fluentcrm.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "newsletter-plugin": {
+    "logo": "/media/items/logos/newsletter-plugin.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/newsletter-plugin.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "inflektion": {
+    "logo": "/media/items/logos/inflektion.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/inflektion.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ortto": {
+    "logo": "/media/items/logos/ortto.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ortto.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "keap": {
+    "logo": "/media/items/logos/keap.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/keap.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "autopilot": {
+    "logo": "/media/items/logos/autopilot.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/autopilot.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "systeme-io": {
+    "logo": "/media/items/logos/systeme-io.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/systeme-io.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hubspot-marketing": {
+    "logo": "/media/items/logos/hubspot-marketing.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/hubspot-marketing.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pardot": {
+    "logo": "/media/items/logos/pardot.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pardot.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kajabi-email": {
+    "logo": "/media/items/logos/kajabi-email.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kajabi-email.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ontraport": {
+    "logo": "/media/items/logos/ontraport.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ontraport.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "podia-email": {
+    "logo": "/media/items/logos/podia-email.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/podia-email.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "paved-news": {
+    "logo": "/media/items/logos/paved-news.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/paved-news.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mailer-press": {
+    "logo": "/media/items/logos/mailer-press.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mailer-press.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "revue-alt": {
+    "logo": "/media/items/logos/revue-alt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/revue-alt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "curated": {
+    "logo": "/media/items/logos/curated.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/curated.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "revue-news": {
+    "logo": "/media/items/logos/revue-news.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/revue-news.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "letterhead": {
+    "logo": "/media/items/logos/letterhead.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/letterhead.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sendx": {
+    "logo": "/media/items/logos/sendx.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sendx.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "flashing-news": {
+    "logo": "/media/items/logos/flashing-news.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/flashing-news.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "smore": {
+    "logo": "/media/items/logos/smore.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/smore.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bigmailer": {
+    "logo": "/media/items/logos/bigmailer.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/bigmailer.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "emailit": {
+    "logo": "/media/items/logos/emailit.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/emailit.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sendloop": {
+    "logo": "/media/items/logos/sendloop.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sendloop.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "email-engine": {
+    "logo": "/media/items/logos/email-engine.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/email-engine.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zoho-campaigns": {
+    "logo": "/media/items/logos/zoho-campaigns.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zoho-campaigns.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sendpulse": {
+    "logo": "/media/items/logos/sendpulse.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/sendpulse.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "act-on": {
+    "logo": "/media/items/logos/act-on.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/act-on.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "freshmarketer": {
+    "logo": "/media/items/logos/freshmarketer.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/freshmarketer.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "automizely": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "sharpspring": {
+    "logo": "/media/items/logos/sharpspring.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/sharpspring.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mailmunch": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "mailer-fox": {
+    "logo": "/media/items/logos/mailer-fox.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mailer-fox.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ecomail": {
+    "logo": "/media/items/logos/ecomail.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/ecomail.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "salesmanago": {
+    "logo": "/media/items/logos/salesmanago.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/salesmanago.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sender-net": {
+    "logo": "/media/items/logos/sender-net.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sender-net.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "optinmonster": {
+    "logo": "/media/items/logos/optinmonster.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/optinmonster.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "listrak": {
+    "logo": "/media/items/logos/listrak.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/listrak.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "klaviyo-alt": {
+    "logo": "/media/items/logos/klaviyo-alt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/klaviyo-alt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bluecore": {
+    "logo": "/media/items/logos/bluecore.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bluecore.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "get-emails": {
+    "logo": "/media/items/logos/get-emails.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/get-emails.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ongage": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "sailthru-alt": {
+    "logo": "/media/items/logos/sailthru-alt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sailthru-alt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "shopify-email": {
+    "logo": "/media/items/logos/shopify-email.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/shopify-email.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mailgun-opt": {
+    "logo": "/media/items/logos/mailgun-opt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mailgun-opt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cakemail": {
+    "logo": "/media/items/logos/cakemail.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cakemail.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sendgrid-mc": {
+    "logo": "/media/items/logos/sendgrid-mc.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sendgrid-mc.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "directmail": {
+    "logo": "/media/items/logos/directmail.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/directmail.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "exponea": {
+    "logo": "/media/items/logos/exponea.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/exponea.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "maropost": {
+    "logo": "/media/items/logos/maropost.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/maropost.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "email-blaster": {
+    "logo": "/media/items/logos/email-blaster.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/email-blaster.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "robly": {
+    "logo": "/media/items/logos/robly.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/robly.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "vision6": {
+    "logo": "/media/items/logos/vision6.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/vision6.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rapidmail": {
+    "logo": "/media/items/logos/rapidmail.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rapidmail.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cleverreach": {
+    "logo": "/media/items/logos/cleverreach.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cleverreach.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "newsletter2go": {
+    "logo": "/media/items/logos/newsletter2go.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/newsletter2go.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sarbacane": {
+    "logo": "/media/items/logos/sarbacane.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sarbacane.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "doppler": {
+    "logo": "/media/items/logos/doppler.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/doppler.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "acumbamail": {
+    "logo": "/media/items/logos/acumbamail.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/acumbamail.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "laposta": {
+    "logo": "/media/items/logos/laposta.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/laposta.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "june-email": {
+    "logo": "/media/items/logos/june-email.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/june-email.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "get-vero": {
+    "logo": "/media/items/logos/get-vero.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/get-vero.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rdstation": {
+    "logo": "/media/items/logos/rdstation.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rdstation.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sequenzy-io": {
+    "logo": "/media/items/logos/sequenzy-io.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sequenzy-io.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "audienceful": {
+    "logo": "/media/items/logos/audienceful.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/audienceful.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sparkloop": {
+    "logo": "/media/items/logos/sparkloop.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sparkloop.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "chamaileon": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "beehiiv-alt": {
+    "logo": "/media/items/logos/beehiiv-alt.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/beehiiv-alt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "beehiiv-boost": {
+    "logo": "/media/items/logos/beehiiv-boost.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/beehiiv-boost.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "voyage": {
+    "logo": "/media/items/logos/voyage.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/voyage.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "unlayer": {
+    "logo": "/media/items/logos/unlayer.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/unlayer.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "beefree": {
+    "logo": "/media/items/logos/beefree.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/beefree.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "paved": {
+    "logo": "/media/items/logos/paved.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/paved.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "maildoso": {
+    "logo": "/media/items/logos/maildoso.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/maildoso.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "emailonacid": {
+    "logo": "/media/items/logos/emailonacid.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/emailonacid.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "reallygoodemails": {
+    "logo": "/media/items/logos/reallygoodemails.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/reallygoodemails.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "glockapps": {
+    "logo": "/media/items/logos/glockapps.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/glockapps.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zerobounce": {
+    "logo": "/media/items/logos/zerobounce.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zerobounce.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "warmup-inbox": {
+    "logo": "/media/items/logos/warmup-inbox.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/warmup-inbox.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kickbox": {
+    "logo": "/media/items/logos/kickbox.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kickbox.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "warmy": {
+    "logo": "/media/items/logos/warmy.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/warmy.jpg",
+    "previewSource": "live-screenshot"
+  }
+}

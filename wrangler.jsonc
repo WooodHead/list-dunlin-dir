@@ -1,0 +1,91 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "list-dunlin-dir",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2026-01-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": { "enabled": true },
+  "assets": {
+    "directory": "./dist/client",
+    "binding": "ASSETS",
+    "not_found_handling": "none",
+    "run_worker_first": true
+  },
+  "vars": {
+    "WINDSEED_ACCOUNT_ORIGIN": "https://dev.windseed.app",
+    "SITE_STAGE": "local",
+    "INDEXNOW_KEY": "fc7b0744f8b661b0f237dc553433d6e1"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "list-dunlin-dir-db-dev",
+      "database_id": "9f620b56-40aa-4248-9013-1b025e06039a"
+    }
+  ],
+  "services": [
+    {
+      "binding": "WINDSEED_AUTH",
+      "service": "windseed-app-dev"
+    }
+  ],
+  "env": {
+    "dev": {
+      "name": "list-dunlin-dir-dev",
+      "vars": {
+        "WINDSEED_ACCOUNT_ORIGIN": "https://dev.windseed.app",
+        "SITE_STAGE": "dev",
+        "INDEXNOW_KEY": "fc7b0744f8b661b0f237dc553433d6e1"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "list-dunlin-dir-db-dev",
+          "database_id": "9f620b56-40aa-4248-9013-1b025e06039a"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app-dev"
+        }
+      ],
+      "routes": [
+        {
+          "pattern": "listdunlin-dev.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ]
+    },
+    "prod": {
+      "name": "list-dunlin-dir",
+      "vars": {
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "SITE_STAGE": "prod",
+        "INDEXNOW_KEY": "fc7b0744f8b661b0f237dc553433d6e1"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "list-dunlin-dir-db",
+          "database_id": "f2495755-4e30-4ec3-a9c3-8ec465b22037"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app"
+        }
+      ],
+      "routes": [
+        {
+          "pattern": "listdunlin.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ],
+      "triggers": {
+        "crons": ["43 5 * * *"]
+      }
+    }
+  }
+}

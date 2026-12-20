@@ -1,0 +1,204 @@
+{
+  "slug": "esp-migration-deliverability-rfp-checklist",
+  "title": "ESP Migration & Deliverability RFP Checklist Before You Sign Annual Billing",
+  "summary": "Verify authentication, list hygiene, warm-up rules, auto-upgrade clauses, and clean exit exports before committing to an annual ESP plan.",
+  "updatedAt": "2026-12-20",
+  "readMinutes": 10,
+  "intro": "Annual billing discounts across email service providers look tempting on paper, typically trimming 10% to 25% off monthly list prices. Yet signing a 12-month contract before verifying DNS authentication, suppression exports, staged sending schedules, and auto-upgrade clauses turns a modest software discount into a costly deliverability or lock-in headache. Use this Request for Proposal (RFP) checklist to validate technical compliance, fine-print commercial terms, and exit portability prior to wiring annual funds. Disclaimer: all USD prices cited below reflect 2026-12-20 live-verified vendor pages and are for internal software budgeting only; they exclude taxes, SMS credits, dedicated IP fees, deliverability add-ons, external SMTP relay costs, and implementation labor. Written vendor quotes and master service agreements govern.",
+  "sections": [
+    {
+      "heading": "Why Annual Discounts Only Pay Off After Technical Sign-Off",
+      "paragraphs": [
+        "Across live-verified 2026-12-20 entry rates, annual prepayments shave meaningful dollars off headline SaaS bills: MailerLite and Brevo drop roughly 10%, Flodesk drops roughly 17.4% ($38/mo vs $46/mo), GetResponse drops roughly 18% ($15.58/mo vs $19/mo Starter; $48.38/mo vs $59/mo Marketer), Sender drops 20% ($7.20/mo vs $9/mo Standard; $12/mo vs $15/mo Pro), Moosend drops roughly 22.2% ($7/mo vs $9/mo), and EmailOctopus drops 25% ($9/mo vs $12/mo).",
+        "Even with a 25% discount, losing primary-inbox placement during a rushed cutover or discovering unbudgeted SMS, seat, or peak-send overages destroys that savings within weeks. Treat annual billing as the final step after a written RFP check, DNS authentication verification, and a realistic 30-day overlapping migration plan."
+      ],
+      "bullets": [
+        "Separately evaluate promotional intros such as Omnisend's 3-month promo ($11.20/mo vs $16/mo regular) and Mailchimp's 15% promo note on 10k+ tiers so renewal modeling uses regular, post-promo pricing.",
+        "Confirm whether upgrading mid-year resets the entire annual commitment or simply prorates the remaining months.",
+        "Verify cancellation notice windows—missing a 30-day or 60-day opt-out notice can auto-renew a full year at the vendor's updated list rate."
+      ]
+    },
+    {
+      "heading": "Authentication and Bulk-Sender Compliance Verification",
+      "paragraphs": [
+        "Major mailbox providers enforce strict sender authentication and unsubscribe rules for bulk email traffic. Google's Email Sender Guidelines and Yahoo's Sender Best Practices both require valid SPF and DKIM authentication, aligned DMARC records (referenced in RFC 7489), low spam-complaint rates, valid reverse DNS/TLS handling, and easy one-click unsubscribe headers for promotional streams.",
+        "Before approving any ESP in an RFP, require the vendor's deliverability or solutions engineer to supply exact DNS records—CNAME or TXT entries for custom return-path (SPF alignment, per RFC 7208 principles), DKIM selector key lengths (at least 2048-bit recommended where supported), and DMARC alignment behavior—plus confirmation that your marketing broadcasts and transactional alerts can run on separate subdomains."
+      ],
+      "bullets": [
+        "Confirm custom-domain tracking links so click URLs align with your own brand domain rather than sharing a generic vendor domain.",
+        "Verify native RFC-compliant List-Unsubscribe and one-click POST unsubscribe headers are enabled by default on all marketing sends.",
+        "Ask whether the vendor blocks or delays sends automatically when you hit high bounce rates, and whether webhook alerts notify your team in real time.",
+        "Document whether dedicated IP addresses are available, what minimum consistent send volume justifies one, and whether warm-up pacing controls are built into the scheduler."
+      ]
+    },
+    {
+      "heading": "List Hygiene, Consent Evidence, and Suppression Exports",
+      "paragraphs": [
+        "A new ESP inherits whatever reputation habits you bring along. Moving stale addresses, unverified contest leads, or missing unsubscribe records immediately contaminates sender reputation on day one—often triggering spam-folder placement right when stakeholders expect migration ROI.",
+        "Clean export hygiene cuts two ways: move only opted-in, recently active contacts into active sending segments, and migrate EVERY historical unsubscribe, hard bounce, and spam complaint into the destination ESP's global suppression list before enabling a single automation or campaign."
+      ],
+      "bullets": [
+        "Export full consent metadata—signup source URL, opt-in timestamp, double-opt-in flag, IP/region when lawfully collected, and preference topics—to satisfy audit inquiries.",
+        "Keep suppressed records separated in a do-not-send table rather than deleting them, preventing accidental re-import from ecommerce orders or CRM syncs.",
+        "Validate older dormant cohorts (non-clicked and non-purchasing for 6–12+ months) with a sunset campaign on your legacy ESP or independent verification tool before crossing over.",
+        "Confirm during RFP review whether the new vendor counts globally suppressed or unsubscribed contacts toward your billable subscriber quota."
+      ]
+    },
+    {
+      "heading": "Designing a Safe Four-Week Staged Domain and IP Ramp-Up",
+      "paragraphs": [
+        "Mailbox providers distrust sudden traffic spikes from unfamiliar IP ranges or freshly authenticated sending domains. Never flip 100% of your list from an old ESP to a new one overnight—even if DNS records look green. Budget at least one overlapping billing month so your old platform continues servicing dormant cohorts while the new platform earns sender trust.",
+        "Start by routing your most engaged recent clickers, repeat buyers, and transactional confirmations in capped daily batches. Measure hard bounces, soft-bounce deferrals, spam complaints, and inbox placement trends after every batch before doubling volume. If complaint or deferral rates spike, pause escalation immediately, inspect authentication headers, and tighten the audience segment."
+      ],
+      "bullets": [
+        "Week 1: DNS records live (SPF, DKIM, DMARC, tracking domain), suppression list loaded, smoke tests to internal Gmail/Yahoo/Outlook/Apple mailboxes, first small waves to 30-day engaged subscribers.",
+        "Week 2: Double daily waves to 60–90-day engaged readers and active lifecycle flows (welcome, post-purchase, cart recovery) while monitoring postmaster feedback.",
+        "Week 3: Expand to 180-day engaged segments and full scheduled newsletters, keeping automated pause rules armed if bounce or complaint metrics climb.",
+        "Week 4: Final audit of remaining automated webhooks, CRM sync parity, unsubscribe syncing back to legacy systems, and full export archive before canceling the legacy subscription."
+      ]
+    },
+    {
+      "heading": "Commercial RFP Clauses: Auto-Upgrades, Overages, Seats, and Add-Ons",
+      "paragraphs": [
+        "Technical deliverability is only half of the procurement equation. The other half sits inside pricing-page footnotes and master service agreements. Exact published models highlight where costs diverge across vendors: contact-capped plans (like Klaviyo, Mailchimp, MailerLite, ActiveCampaign, Omnisend, AWeber, GetResponse, Loops, Drip, and Bento) behave very differently from send-volume models (like Brevo, Mailjet, and Mailcoach) or flat rates (Flodesk).",
+        "Always request written answers on peak-month billing, seat ceilings, send multipliers, SMS fees, and add-on minimums. ActiveCampaign's verified 1k-contact annual ladder illustrates how seat and send rules bundle together: Starter ($15/mo, 10x sends, 1 seat), Plus ($49/mo, 10x, 1 seat), Pro ($79/mo, 12x, 3 seats), and Enterprise ($145/mo, 15x, 5 seats). AWeber similarly differentiates Lite (10x sends) from Plus (12x sends). Knowing those rules before signing prevents awkward surprise upgrades during holiday promotions."
+      ],
+      "bullets": [
+        "Ask whether a temporary one-week contact spike (such as a viral giveaway) permanently bumps your monthly or annual tier or only triggers a one-time overage invoice.",
+        "Separate SMS pricing explicitly: Klaviyo bills SMS separately, Drip adds SMS from $39/mo on top of its $39/mo email entry, and Omnisend publishes SMS starting from $0.007 before carrier pass-through fees.",
+        "Request an itemized quote showing optional extras—dedicated IPs, priority support, onboarding fees, extra seats, and custom API limits—excluded from the headline price.",
+        "Double-check Brevo's Professional entry point ($449.08/mo annual / $499/mo monthly from 150k emails/mo) vs Starter ($8.08/mo annual) and Standard ($16.17/mo annual) so you do not overbuy enterprise features before your send volume requires them."
+      ]
+    },
+    {
+      "heading": "Exit Portability and Open-Source Leverage in Renewal Talks",
+      "paragraphs": [
+        "The single best moment to negotiate clean exit rights is before you sign the first annual order form. Once customer profiles, behavioral events, email templates, and suppression tables are locked inside proprietary UI builders, switching carries steep labor friction.",
+        "Verify bulk export access via both UI CSV downloads and documented REST APIs—covering contacts, custom properties, historical engagement timestamps, unsubscribe/bounce suppression logs, and raw template HTML. Even if you intend to stay on managed SaaS, benchmarking against transparent formula tools (Bento, Mailcoach, Flodesk) and $0-license open-source stacks (listmonk, Mautic, Keila, Dittofeed, Plunk, BillionMail) strengthens your hand during renewal negotiations, provided your evaluation includes hosting, SMTP relay, and engineering labor."
+      ],
+      "bullets": [
+        "Contractually confirm you retain full data-export access for at least 30 days after a non-renewal notice so staff are never locked out mid-migration.",
+        "Store master email HTML modules, plain-text copy, and automation flow diagrams in your own version control rather than relying solely on proprietary drag-and-drop editors.",
+        "Evaluate hybrid BYO-relay options like Mailcoach ($9.99/mo base for 2k emails + $0.001/extra email BYO vs $0.002 managed) when you want an independent sender-reputation layer you can carry between marketing frontends.",
+        "Confirm open-source readiness honestly: self-hosting listmonk, Mautic, Keila, Dittofeed, Plunk, or BillionMail eliminates SaaS licenses ($0 software) while shifting server uptime, backups, and relay billing onto internal ops."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "title": "Technical Deliverability and Authentication RFP Matrix",
+      "headers": ["RFP Domain", "Specific Requirement", "Evidence to Request", "Pass / Fail Check", "Reference Standard"],
+      "rows": [
+        ["SPF & Return-Path", "Custom aligned bounce/return-path subdomain", "Sample DNS TXT/CNAME records & alignment guide", "Must align with From domain", "RFC 7208 principles / Google"],
+        ["DKIM Signing", "Custom domain selector signing (2048-bit where supported)", "Live test message headers from sandbox account", "PASS with custom d= domain", "Google & Yahoo sender rules"],
+        ["DMARC Alignment", "Passes DMARC under relaxed or strict alignment", "Sample Authentication-Results header screenshot", "Aligned SPF or DKIM passes", "RFC 7489 DMARC"],
+        ["One-Click Unsubscribe", "RFC-compliant List-Unsubscribe + POST headers", "Raw header dump from test promotional email", "Present & processed promptly", "Google & Yahoo bulk rules"],
+        ["Stream Separation", "Separate subdomains for marketing vs transactional", "Subdomain config fee & IP-pool isolation note", "No shared blast-receipt failure", "Operational best practice"],
+        ["Dedicated vs Shared IP", "Clear threshold for dedicated IP & warm-up rules", "Written policy on minimum volume & IP pricing", "No forced premature IP fee", "Vendor deliverability policy"],
+        ["Bounces & Feedback Loops", "Real-time webhook/API export of bounces & complaints", "API docs + webhook payload sample", "Automated suppression sync", "Operational best practice"],
+        ["TLS & Privacy Controls", "Opportunistic/enforced TLS in transit + DPA", "Security sheet & signed DPA template", "Matches regional legal rules", "Procurement compliance"]
+      ]
+    },
+    {
+      "title": "Commercial Contract & Fine-Print RFP Questions (With 2026-12-20 Context)",
+      "headers": ["Clause Category", "Exact Question to Put in Writing", "Verified Pricing Context", "High-Risk Answer", "Safer Buyer Term"],
+      "rows": [
+        ["Billable Contact Rule", "Do unsubscribed, bounced, or suppressed emails count?", "Active-profile (Klaviyo/Bento) vs contact tiers vary", "Every stored row bills forever", "Global suppressions free or excluded"],
+        ["Annual Lock-In & Discount", "What is regular post-promo annual vs monthly cost?", "10% (MailerLite/Brevo) to 25% (EmailOctopus) off", "Promo masks steep renewal rate", "Locked cap on Year 2 renewal"],
+        ["Auto-Upgrade / Overage", "Does a peak week bump the full annual contract?", "High-send Q4 peaks trigger tier caps fast", "Permanent ratchet upward", "One-time overage or monthly flex"],
+        ["Monthly Send Multipliers", "What exact multiple of list size can we email/mo?", "ActiveCampaign 10x/12x/15x; AWeber 10x/12x", "Unstated hard pause mid-launch", "Written cap + predictable overage"],
+        ["Team Seat Limits", "How many user logins & roles are included?", "ActiveCampaign 1k: 1 / 1 / 3 / 5 seats by tier", "High per-seat agency add-on", "Explicit seat bundle in order form"],
+        ["SMS & Add-On Separation", "How are SMS segments, carrier fees & MMS billed?", "Klaviyo/Drip ($39+ add-on) separate; Omnisend $0.007+", "Bundled credits expire monthly", "Pay-as-you-go or transparent pass-through"],
+        ["Tier Feature Gating", "Which deliverability/SSO tools force a jump?", "Brevo Standard $16.17 vs Pro $449.08 (150k+)", "Critical DNS/SSO locked in top tier", "Itemized feature matrix signed"],
+        ["Renewal & Exit Window", "What notice stops auto-renewal & keeps export open?", "Standard annual contract risk", "60–90 day window, immediate lock", "30-day notice + 30-day export grace"]
+      ]
+    },
+    {
+      "title": "Illustrative Four-Week Overlapping ESP Migration & Ramp-Up Plan",
+      "headers": ["Phase", "Target Days", "Audience Segment on New ESP", "Legacy ESP Role", "Primary Health Check", "Pause / Rollback Trigger"],
+      "rows": [
+        ["Phase 0: Prep", "Days 1–5", "None (internal test seeds only)", "100% live traffic", "SPF/DKIM/DMARC pass; tracking TLS", "Any header alignment FAIL"],
+        ["Phase 1: Seed Wave", "Days 6–10", "30-day clickers & recent buyers", "90%+ remaining list", "Hard bounce, spam complaint, inbox check", "Elevated bounce/complaint spike"],
+        ["Phase 2: Core Flows", "Days 11–18", "Welcome, cart & 60–90-day engaged", "Cold cohorts & bulk promos", "Postmaster feedback & webhook sync", "Deferral surge or broken links"],
+        ["Phase 3: Full Active", "Days 19–25", "180-day engaged + scheduled digest", "Dormant sunset only", "Reply rate, conversion parity, unsub sync", "Sustained spam-folder placement"],
+        ["Phase 4: Cutover", "Days 26–30", "100% active opted-in audience", "Read-only archive export", "Final suppression & billing verification", "Delay cancel until export verified"]
+      ]
+    },
+    {
+      "title": "Weighted RFP Vendor Scorecard Template (Illustrative, Sums to 100%)",
+      "headers": ["Evaluation Criterion", "Weight", "What to Inspect Before Signing", "Self-Hosted / BYO Benchmark", "Required Written Proof"],
+      "rows": [
+        ["Deliverability & Compliance", "25%", "SPF/DKIM/DMARC, one-click unsub, IP policy", "Full control via BYO SMTP + listmonk/Mautic", "Sandbox raw header dump"],
+        ["Total Annual Cost & Overages", "20%", "Base tier + SMS + seats + Q4 peaks + taxes", "Mailcoach formula / Bento / Flodesk flat", "Dated itemized annual quote"],
+        ["Suppression & Consent Portability", "15%", "CSV/API export of opt-ins, bounces, unsubs", "Direct Postgres/DB ownership in OSS", "Sample bulk export schema"],
+        ["Core Workflow & Integration Fit", "15%", "Ecommerce/CRM webhooks, event speed, APIs", "Dittofeed/Plunk/Mautic event flexibility", "Live sandbox webhook demo"],
+        ["Migration & Ramp-Up Support", "15%", "Warm-up scheduler, DNS help, SLA response", "Internal DevOps responsibility", "Named support tier in SLA"],
+        ["Renewal & Exit Terms", "10%", "Notice window, post-cancel export grace, cap", "Zero SaaS vendor lock-in ($0 license)", "Redlined order form clause"]
+      ]
+    }
+  ],
+  "caseStudy": {
+    "title": "Procurement Case Study: Auditing an Annual Contract Switch for a 35,000-Subscriber SaaS + Content Team",
+    "summary": "An illustrative B2B SaaS company combining a weekly newsletter with product lifecycle emails hits 35,000 active contacts and receives an annual migration proposal promising a 15% discount. Before signing, finance and engineering run this RFP checklist against live-verified benchmarks.",
+    "steps": [
+      "Establish exact published price anchors first: at 35,000 active users Bento's published formula equals $329.00/mo ($3,948/yr, unlimited marketing sends); Flodesk Email equals $38/mo annual ($456/yr) for simple broadcasts only; Brevo Professional starts at $449.08/mo annual from 150,000 emails/mo; Mailcoach at 4 sends/mo (140,000 emails/mo) equals $285.99/mo managed or $147.99/mo BYO (plus external SMTP bills).",
+      "Request written confirmation of suppressed-contact billing: the incumbent quote counted 9,000 historical unsubscribed records, inflating the quoted contact band unnecessarily. Moving those records into a free global suppression table shrinks the active sending tier immediately.",
+      "Inspect sandbox raw email headers for SPF return-path alignment, custom 2048-bit DKIM signing, RFC 7489 DMARC pass status, and one-click POST List-Unsubscribe compliance across Google and Yahoo test inboxes.",
+      "Budget 30 days of overlapping legacy + new ESP monthly billing to complete the four-week staged ramp-up—never flipping all 35,000 subscribers overnight simply to trigger an annual start date early.",
+      "Audit contract terms for team seats (benchmarking against ActiveCampaign's 1/1/3/5 seat structure), SMS separation, renewal notice timing (securing 30 days instead of 60 days), and a 30-day post-cancel CSV/API export window.",
+      "Record internal engineering hours before comparing self-hosted alternatives like listmonk, Mautic, Keila, Dittofeed, Plunk, or BillionMail; approve the annual order form only once every line item matches a signed vendor quote (excluding local taxes and internal labor)."
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Should we pay for two ESPs at the same time during migration?",
+      "a": "Yes—budgeting one overlapping billing month is standard risk management. Running your legacy ESP in parallel while ramping up engaged segments on the new ESP protects inbox placement and lets you pause or revert immediately if DNS or webhook issues surface."
+    },
+    {
+      "q": "Why must we migrate unsubscribed and bounced emails if we never plan to email them?",
+      "a": "Loading historical unsubscribes, hard bounces, and spam complaints into the new ESP's global suppression list guarantees those addresses cannot be emailed again through an accidental CRM import or store sync. Emailing previously unsubscribed users damages sender reputation and creates regulatory risk."
+    },
+    {
+      "q": "Does every 25,000-to-50,000-contact sender need a dedicated IP address?",
+      "a": "No. Low-volume or irregular senders often perform better on well-managed shared IP pools because consistent daily volume is needed to build and maintain IP reputation. Ask every vendor for their written volume guidance before paying extra for a dedicated IP add-on."
+    },
+    {
+      "q": "How do Google and Yahoo sender requirements affect our RFP checklist?",
+      "a": "Both Google's Email Sender Guidelines and Yahoo's Sender Best Practices require proper SPF, DKIM, and aligned DMARC authentication (RFC 7489), low spam-complaint rates, valid headers, and simple one-click unsubscribes for bulk mail. Any ESP that cannot prove compliance in sandbox headers should fail the technical check."
+    },
+    {
+      "q": "How can we prevent a seasonal Q4 campaign from permanently raising our annual tier?",
+      "a": "Ask in writing whether temporary contact spikes or holiday send bursts cause a permanent tier ratchet or only a one-time overage bill. Prune chronically unengaged addresses before Q4, verify send-cap multiples (like ActiveCampaign's 10x–15x or AWeber's 10x–12x), and monitor list velocity weekly."
+    },
+    {
+      "q": "Which annual billing discounts are actually verified across popular ESPs?",
+      "a": "As of 2026-12-20, verified annual savings over monthly billing include roughly 10% on MailerLite and Brevo, ~17.4% on Flodesk, ~18% on GetResponse, 20% on Sender, ~22.2% on Moosend, and 25% on EmailOctopus. Always compare post-promo annual pricing rather than introductory multi-month promotions."
+    },
+    {
+      "q": "Does benchmarking against open-source tools help during SaaS renewals?",
+      "a": "Yes—knowing the real total cost of BYO relay setups (such as Mailcoach BYO) and $0-license open-source platforms (listmonk, Mautic, Keila, Dittofeed, Plunk, BillionMail) gives procurement credible alternatives. Be sure to include cloud hosting, SMTP relay fees, backups, and engineering hours so the comparison stays realistic."
+    }
+  ],
+  "sources": [
+    { "label": "Google Email Sender Guidelines", "url": "https://support.google.com/a/answer/81126" },
+    { "label": "Yahoo Sender Best Practices", "url": "https://senders.yahooinc.com/best-practices/" },
+    { "label": "IETF RFC 7489: DMARC Specification", "url": "https://datatracker.ietf.org/doc/html/rfc7489" },
+    { "label": "Bento Official Pricing", "url": "https://bentonow.com/pricing" },
+    { "label": "Mailcoach Official Pricing", "url": "https://www.mailcoach.app/pricing" },
+    { "label": "Flodesk Official Pricing", "url": "https://flodesk.com/pricing" },
+    { "label": "Brevo Official Pricing", "url": "https://www.brevo.com/pricing/" },
+    { "label": "ActiveCampaign Official Pricing", "url": "https://www.activecampaign.com/pricing" },
+    { "label": "Klaviyo Official Pricing", "url": "https://www.klaviyo.com/pricing" },
+    { "label": "Omnisend Official Pricing", "url": "https://www.omnisend.com/pricing" },
+    { "label": "Drip Official Pricing", "url": "https://www.drip.com/pricing" },
+    { "label": "MailerLite Official Pricing", "url": "https://www.mailerlite.com/pricing" },
+    { "label": "EmailOctopus Official Pricing", "url": "https://emailoctopus.com/pricing" },
+    { "label": "GetResponse Official Pricing", "url": "https://www.getresponse.com/pricing" },
+    { "label": "AWeber Official Pricing", "url": "https://www.aweber.com/pricing.htm" },
+    { "label": "Moosend Official Pricing", "url": "https://moosend.com/pricing/" },
+    { "label": "Sender Official Pricing", "url": "https://www.sender.net/pricing/" },
+    { "label": "listmonk Open-Source Project", "url": "https://listmonk.app/" },
+    { "label": "Mautic Open-Source Project", "url": "https://mautic.org/" },
+    { "label": "Dittofeed Open-Source Project", "url": "https://www.dittofeed.com/" }
+  ]
+}

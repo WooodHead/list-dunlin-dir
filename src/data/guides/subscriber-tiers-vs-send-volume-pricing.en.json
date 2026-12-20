@@ -1,0 +1,473 @@
+{
+  "slug": "subscriber-tiers-vs-send-volume-pricing",
+  "title": "Subscriber Tiers vs Send-Volume Pricing: Finding Your Exact Crossover Point",
+  "summary": "Calculate when low-frequency lists win on Brevo, Mailjet, or Mailcoach and when high-frequency campaigns win on flat-rate or unlimited-send platforms using verified 2026-12-20 formulas.",
+  "updatedAt": "2026-12-20",
+  "readMinutes": 8,
+  "intro": "Every growing marketing team eventually hits the same renewal question: should we keep paying for every subscriber stored in our database, or switch to a vendor that charges by emails sent? Guessing by instinct routinely wastes thousands of dollars a year, because the winner flips completely depending on a single ratio—how many emails you send per stored contact each month. Using only verified 2026-12-20 official pricing pages and exact published formulas (Bento, Mailcoach, Flodesk, and verified checkpoints from Brevo, Mailjet, and subscriber-tier ESPs), this guide shows how to calculate your exact crossover point without inventing hidden vendor tiers. Disclaimer: All USD estimates are for internal software budgeting only. They exclude taxes, SMS credits, dedicated IPs, deliverability add-ons, third-party SMTP relays, and hosting labor. Written vendor quotes always govern final procurement.",
+  "sections": [
+    {
+      "heading": "The One Ratio That Decides Which Billing Meter Wins",
+      "paragraphs": [
+        "Call your monthly send cadence f: total emails sent divided by total billable contacts (f = E / N). A quarterly product bulletin sits near f = 0.3 to 1. A biweekly digest runs at f = 2. A weekly newsletter runs at f = 4. An ecommerce store sending two promos a week plus triggered flows often hits f = 8 to 12. A daily weekday newsletter runs at f = 20 or higher.",
+        "Subscriber-tier and active-user plans behave like an all-you-can-eat ticket up to their send-cap multiplier. Every extra email you send to the same reader lowers your marginal cost per email—until you hit the cap. Send-volume and pay-per-send plans invert that relationship. Storing inactive contacts costs $0 extra on Brevo, Mailjet Essential+, or Mailcoach, while every extra campaign adds a predictable charge to the invoice.",
+        "That simple geometry explains why two businesses with the exact same 25,000-person list can rationally pick completely different vendors. Neither vendor is universally cheaper; the winner is determined by whether your cadence lands below or above the crossover ratio."
+      ],
+      "bullets": [
+        "Compute f using actual monthly sent volume from your last 90 days—including welcome sequences, cart reminders, and re-engagement campaigns—not just scheduled newsletters.",
+        "Measure dormant drag separately: calculate what share of your billed list has not opened or clicked in 180 days.",
+        "Separate seasonal spikes from baseline months so one Black Friday promo does not force an oversized annual subscriber commitment."
+      ]
+    },
+    {
+      "heading": "Exact Break-Even Math You Can Verify Directly on 2026-12-20",
+      "paragraphs": [
+        "Most comparisons online rely on stale screenshots or fabricated enterprise tables. Fortunately, three platforms publish exact algebraic formulas on 2026-12-20, allowing clean, auditable crossover math with zero speculation.",
+        "First, compare Bento (active-user metered, unlimited marketing sends) against Flodesk (flat unlimited email rate). Bento charges $29/mo up to 5,000 active users and $0.01 per extra active user up to 50,000. Setting $29 + (N − 5,000) × $0.01 equal to Flodesk's annual rate of $38/mo gives N = 5,900 active users. Against Flodesk's monthly rate of $46/mo, the break-even lands at N = 6,700 active users. Below 5,900 active users, Bento is cheaper; above 6,700 active users, Flodesk costs less on software sticker price alone (provided Flodesk covers your workflow needs).",
+        "Second, compare Mailcoach (pay-per-send, unlimited contacts) against Flodesk (flat unlimited). Mailcoach charges $9.99/mo base for 2,000 emails, plus $0.002 per extra email built-in (or $0.001 BYO software only). Setting Mailcoach built-in equal to Flodesk annual ($38/mo) solves to 16,005 emails/mo. Against Flodesk monthly ($46/mo), Mailcoach built-in crosses at 20,005 emails/mo. If you connect your own SMTP relay (BYO), Mailcoach's software-only fee crosses $38/mo at 30,010 emails/mo and crosses $46/mo at 38,010 emails/mo—though adding your external SMTP bill moves that real-world breakeven lower.",
+        "Third—and most illuminating for teams choosing between subscriber-based and send-based meters—compare Bento directly against Mailcoach at every list size from 5,000 to 100,000. At 5,000 active users, Bento costs $29.00/mo; Mailcoach built-in reaches $29.00/mo at 11,505 emails/mo, or 2.30 sends per user per month. At 10,000 active users, Bento costs $79.00/mo; Mailcoach built-in hits $79.00/mo at 36,505 emails/mo, or 3.65 sends/user/mo. At 25,000 active users, Bento costs $229.00/mo; Mailcoach built-in hits $229.00/mo at 111,505 emails/mo, or 4.46 sends/user/mo. At 50,000 active users, Bento costs $479.00/mo; Mailcoach built-in crosses at 236,505 emails/mo (4.73 sends/user/mo). At 100,000 active users, Bento costs $929.00/mo; Mailcoach built-in crosses at 461,505 emails/mo (4.62 sends/user/mo). Notice how tightly that boundary clusters: roughly 3.7 to 4.7 sends per subscriber per month separates the two exact formulas across an entire order of magnitude of growth."
+      ],
+      "bullets": [
+        "Remember the exact rule of thumb between Bento and Mailcoach built-in at 10k–100k: send fewer than ~4 emails per active user per month and pay-per-send wins; send more than ~5 emails per active user per month and active-user unlimited sending wins.",
+        "On Mailcoach BYO software-only pricing, the crossover shifts upward to roughly 7.1 to 9.4 sends/user/mo before external SMTP costs are added.",
+        "Whenever a vendor uses a flat price rather than a per-user formula, the math favors flat unlimited even sooner—as long as feature depth meets your marketing requirements."
+      ]
+    },
+    {
+      "heading": "How Embedded Send-Cap Multipliers Change Subscriber-Tier Math",
+      "paragraphs": [
+        "Even when you commit to a subscriber-tier platform, 'unlimited emails' is not universal. Many vendors restrict how frequently you can mail each contact before forcing an upgrade. Ignoring that multiplier creates a painful surprise for high-frequency senders.",
+        "Across verified 2026-12-20 base plans, send caps fall into three buckets. Entry 10x–12x caps cover Klaviyo Email ($20/mo, 500 profiles, 10x reference), Mailchimp Standard ($20/mo, 0–500 contacts, 6,000 emails = 12x), AWeber Lite ($12.50/mo annual, 10x) and Plus ($20/mo annual, 12x), Omnisend Standard ($16/mo regular, 12x reference), Sender Standard ($7.20/mo annual, 6,000 emails) and Pro ($12/mo annual, 12,000 emails), and ActiveCampaign at 1,000 contacts (Starter $15 and Plus $49 at 10x; Pro $79 at 12x; Enterprise $145 at 15x). Higher 15x–20x caps include Elastic Email Starter ($29/mo, 2,500 contacts, 37,500 emails = 15x) and EmailOctopus Pro ($9/mo annual, 500 subs, 10,000 emails = 20x).",
+        "True unlimited sending inside subscriber or active-user plans appears on MailerLite Power ($22.50/mo annual, 500 subs), GetResponse Starter ($15.58/mo annual) and Marketer ($48.38/mo annual), Moosend Pro ($7/mo annual), beehiiv (Free, Lite $49/mo annual, Pro $95/mo annual at 1,000 subs), Ghost(Pro) (Starter $15/mo, Publisher $29/mo at 1,000 members; Business $199/mo at 10,000 members), Loops Growth ($49/mo, 5,000 contacts), Drip ($39/mo, 1–2,500 people), Bento (exact formula), and Flodesk ($38/mo annual flat).",
+        "Notice the trap for daily senders: a daily weekday newsletter (20–22 sends per month) immediately breaks a 10x, 12x, or even 15x cap—forcing you to buy double the contact bracket just to unlock enough email volume, even if your list count did not grow."
+      ],
+      "bullets": [
+        "If your cadence exceeds 10 emails per contact per month, shortlist unlimited-send tiers (MailerLite Power, GetResponse, Moosend, Loops, Drip, beehiiv, Bento, or Flodesk) before evaluating 10x-capped plans.",
+        "Watch EmailOctopus Pro's 20x cap closely: it covers up to 20 sends/mo per subscriber at the 500-subscriber base (10,000 emails), which works comfortably for most newsletters.",
+        "Double-check whether triggered flows (welcome, password reset, cart reminders) consume the same multiplier bucket as broadcast campaigns."
+      ]
+    },
+    {
+      "heading": "Why Dormant Lists Punish Subscriber Pricing—and When Send Tiers Shine",
+      "paragraphs": [
+        "Most mature companies do not have a clean, evenly engaged audience. An ecommerce store or B2B software vendor often accumulates a large tail of buyers, webinar registrants, and trial signups who stay on file for seasonal announcements or win-back offers.",
+        "On a subscriber-tier plan, keeping 40% inactive contacts means roughly 40% of your contact bill goes toward people you barely mail. On a send-volume or pay-per-send plan with unlimited contacts—Brevo Starter ($8.08/mo annual from 5,000 emails), Brevo Standard ($16.17/mo annual), Brevo Professional ($449.08/mo annual from 150,000 emails), Mailjet Essential ($17.10/mo annual, 15,000 emails), Mailjet Premium ($26.10/mo annual, 15,000 emails), or Mailcoach ($9.99/mo base + per-email overage)—storing those dormant records carries zero direct contact fee.",
+        "That does not mean you should mail unengaged contacts recklessly. Sending repeatedly to dead addresses damages inbox placement across your active audience too. Rather, send-volume billing lets you keep historical records legally subscribed inside one tool while mailing only healthy segments once a month or once a quarter."
+      ],
+      "bullets": [
+        "Verify where unlimited contacts start on Mailjet: Starter ($8.10/mo, 8,000 emails) caps contacts at 2,000; unlimited contacts begin at Essential ($17.10/mo annual, 15,000 emails).",
+        "On Brevo, paid plans include unlimited contacts right from Starter ($8.08/mo annual, from 5,000 emails/mo), making it strong for large, low-frequency lists.",
+        "Always run sunset and bounce hygiene regardless of billing model so inbox placement stays strong."
+      ]
+    },
+    {
+      "heading": "Free-Tier Cliffs That Trigger Your First Unplanned Bill",
+      "paragraphs": [
+        "The first crossover many startups encounter is not between two paid platforms—it is the sudden drop off a free-tier cliff. Vendors design free quotas along very different axes, so a free tier that looks generous on day one can trigger an invoice faster than expected.",
+        "Compare the verified 2026-12-20 free ceilings side by side. EmailOctopus (2,500 subscribers / 10,000 emails/mo) and Sender (2,500 subscribers / 15,000 emails/mo) offer the largest contact ceilings among classic newsletter tools. However, once Sender users cross 2,500 subscribers or upgrade to remove branding onto Standard ($7.20/mo annual), note that Standard's published base lists 6,000 emails/mo—lower than the free plan's 15,000 emails/mo. Mailjet's free plan prioritizes send volume (6,000 emails/mo) over contacts (1,000 cap). Loops gives 1,000 contacts and 4,000 sends per 30 days before stepping to Growth at $49/mo (5,000 contacts, unlimited sends). beehiiv grants 1,000 subscribers with unlimited sends before Lite at $49/mo annual. Elastic Email grants 1,000 contacts and 3,000 emails/mo before Starter at $29/mo (2,500 contacts, 37,500 emails/mo). Meanwhile, Klaviyo, MailerLite, and Omnisend all sit at 250 contacts/profiles and 500 emails/mo, pushing fast-growing stores into paid billing quickly. Brevo removes the contact ceiling forever on Free, enforcing a daily cap instead.",
+        "Track whichever limit you will hit first: if your list grows linearly while cadence stays flat, subscriber ceilings trigger first. If you double send frequency before a launch, monthly email caps trigger first."
+      ],
+      "bullets": [
+        "Do not choose a free plan solely by maximum subscribers if its monthly email allowance restricts your onboarding cadence (for example, 4,000 sends/30d on Loops or 3,000/mo on Elastic Email).",
+        "Budget your first paid jump right when signing up for a free plan—especially where the first paid tier leaps to $29–$49/mo (Elastic Email, beehiiv, Loops).",
+        "Check Brevo's free daily cap before running any multi-thousand-contact announcement on day one."
+      ]
+    },
+    {
+      "heading": "Four Levers to Lower Costs Before Switching Platforms",
+      "paragraphs": [
+        "Migration carries real engineering work, template rebuilding, DNS changes, and deliverability risk on a fresh sending setup. Before jumping from subscriber-tier to send-volume pricing (or vice versa), test four lower-friction levers.",
+        "First, prune suppressed and chronically unengaged contacts before your billing tier locks or renews. Removing 25% of dormant records on a subscriber-tier plan often eliminates the need to migrate altogether—and typically improves open rates and inbox placement at the same time.",
+        "Second, split low-frequency archive announcements away from high-frequency automation if your team runs both. Some SaaS companies keep core triggered workflows inside a specialized tool (or self-hosted Dittofeed / Plunk) while routing rare quarterly blasts through a send-volume ESP or Mailcoach.",
+        "Third, test annual discounts only after measuring real cadence for two to three billing cycles. Remember that verified annual discounts cut software bills by roughly 10% to 25% (for instance, MailerLite 10%, Brevo Starter ~10%, GetResponse ~18%, Sender 20%, Moosend ~22%, EmailOctopus Pro 25%, plus EmailOctopus's 20% nonprofit discount).",
+        "Fourth, evaluate open-source self-hosting (listmonk, Keila, Mautic, BillionMail) only once your team has Linux maintenance hours to spare and enough monthly volume that VPS hosting plus external SMTP relay costs sit well below a managed ESP quote."
+      ],
+      "bullets": [
+        "Always export a full suppression and unsubscribe list before pruning or switching vendors so you never accidentally re-email opted-out readers.",
+        "Avoid migrating right before a major holiday peak; execute DNS verification and gradual send-volume ramp-up 6–8 weeks ahead of critical revenue months.",
+        "For any non-formula vendor tier above the verified base rate, plug two live written quotes directly into the crossover formula shown above rather than estimating linearly."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1: Exact Published Break-Even Points (2026-12-20 Software Fees Only)",
+      "headers": [
+        "Comparison Pair",
+        "Billing Basis",
+        "Exact Mathematical Crossover",
+        "Which Side Wins Below / Above",
+        "Key Feature Caveat"
+      ],
+      "rows": [
+        [
+          "Bento vs Flodesk",
+          "Annual ($38/mo Flodesk)",
+          "5,900 active users",
+          "Bento < 5,900; Flodesk > 5,900",
+          "Bento focuses on lifecycle automation; Flodesk on visual email"
+        ],
+        [
+          "Bento vs Flodesk",
+          "Monthly ($46/mo Flodesk)",
+          "6,700 active users",
+          "Bento < 6,700; Flodesk > 6,700",
+          "Same feature split; both include unlimited email sends"
+        ],
+        [
+          "Mailcoach built-in vs Flodesk",
+          "Annual ($38/mo Flodesk)",
+          "16,005 emails/mo",
+          "Mailcoach < 16,005; Flodesk > 16,005",
+          "Mailcoach allows unlimited contacts & API/automation flexibility"
+        ],
+        [
+          "Mailcoach built-in vs Flodesk",
+          "Monthly ($46/mo Flodesk)",
+          "20,005 emails/mo",
+          "Mailcoach < 20,005; Flodesk > 20,005",
+          "Exceeding Flodesk requires checking fair-use sending rules"
+        ],
+        [
+          "Mailcoach BYO (software only, excl. SMTP) vs Flodesk",
+          "Annual ($38/mo Flodesk)",
+          "30,010 emails/mo",
+          "Mailcoach BYO < 30,010; Flodesk > 30,010",
+          "Software fee only; external SMTP relay bills lower the real crossover"
+        ],
+        [
+          "Mailcoach BYO (software only, excl. SMTP) vs Flodesk",
+          "Monthly ($46/mo Flodesk)",
+          "38,010 emails/mo",
+          "Mailcoach BYO < 38,010; Flodesk > 38,010",
+          "Software fee only; external SMTP relay bills lower the real crossover"
+        ]
+      ]
+    },
+    {
+      "title": "Table 2: Bento vs Mailcoach Exact Crossover by List Size (2026-12-20 Formulas)",
+      "headers": [
+        "Active Users / List Size (N)",
+        "Bento Monthly (USD)",
+        "Mailcoach Built-In Breakeven (Emails/mo)",
+        "Breakeven Sends / User / Mo (Built-In)",
+        "Mailcoach BYO Breakeven (Emails/mo, excl. SMTP)",
+        "BYO Sends / User / Mo (excl. SMTP)"
+      ],
+      "rows": [
+        [
+          "5,000",
+          "$29.00",
+          "11,505",
+          "2.30x",
+          "21,010",
+          "4.20x"
+        ],
+        [
+          "10,000",
+          "$79.00",
+          "36,505",
+          "3.65x",
+          "71,010",
+          "7.10x"
+        ],
+        [
+          "15,000",
+          "$129.00",
+          "61,505",
+          "4.10x",
+          "121,010",
+          "8.07x"
+        ],
+        [
+          "25,000",
+          "$229.00",
+          "111,505",
+          "4.46x",
+          "221,010",
+          "8.84x"
+        ],
+        [
+          "50,000",
+          "$479.00",
+          "236,505",
+          "4.73x",
+          "471,010",
+          "9.42x"
+        ],
+        [
+          "100,000",
+          "$929.00",
+          "461,505",
+          "4.62x",
+          "921,010",
+          "9.21x"
+        ]
+      ]
+    },
+    {
+      "title": "Table 3: Verified Free-Tier Cliffs and First Paid Jump (2026-12-20)",
+      "headers": [
+        "Platform",
+        "Free Quota Verified",
+        "First Paid Step Verified",
+        "Included Send Allowance",
+        "What Triggers Your First Bill"
+      ],
+      "rows": [
+        [
+          "EmailOctopus",
+          "2,500 subs / 10,000 emails/mo",
+          "Pro $9/mo ann. ($12 mo, 500 subs)",
+          "10,000 emails/mo (20x)",
+          "Crossing 2,500 subs, 10k sends, or branding removal"
+        ],
+        [
+          "Sender",
+          "2,500 subs / 15,000 emails/mo",
+          "Standard $7.20/mo ann. ($9 mo)",
+          "6,000 emails/mo (watch drop!)",
+          "Crossing 2,500 subs or unlocking paid features"
+        ],
+        [
+          "Mailjet",
+          "1,000 contacts / 6,000 emails/mo",
+          "Starter $8.10/mo (2k cap); Ess. $17.10/mo ann.",
+          "8,000 (Starter) / 15,000 (Ess.)",
+          "Exceeding 1k contacts, 6k emails, or needing unlimited contacts"
+        ],
+        [
+          "Brevo",
+          "Unlimited contacts / daily cap",
+          "Starter $8.08/mo ann. ($9 mo)",
+          "From 5,000 emails/mo",
+          "Outgrowing daily cap or removing Brevo branding"
+        ],
+        [
+          "Loops",
+          "1,000 contacts / 4,000 sends per 30d",
+          "Growth $49/mo (5,000 contacts)",
+          "Unlimited sends",
+          "Exceeding 1k contacts or 4,000 rolling 30-day sends"
+        ],
+        [
+          "beehiiv",
+          "1,000 subs / unlimited sends",
+          "Lite $49/mo ann. (1,000 subs)",
+          "Unlimited sends",
+          "Exceeding 1,000 subs or enabling growth/monetization tools"
+        ],
+        [
+          "Elastic Email",
+          "1,000 contacts / 3,000 emails/mo",
+          "Starter $29/mo (2,500 contacts)",
+          "37,500 emails/mo (15x)",
+          "Exceeding 1,000 contacts or 3,000 monthly sends"
+        ],
+        [
+          "Klaviyo",
+          "250 active profiles / 500 emails/mo",
+          "Email $20/mo (500 profiles)",
+          "5,000 emails/mo (10x ref.)",
+          "Passing 250 active profiles or 500 monthly emails"
+        ],
+        [
+          "MailerLite",
+          "250 subs / 500 emails/mo",
+          "Comfort $10.80/mo ann. ($12 mo)",
+          "Power ($22.50 ann.) unlimited",
+          "Passing 250 subscribers or 500 monthly emails"
+        ],
+        [
+          "Omnisend",
+          "250 contacts / 500 emails/mo",
+          "Standard $48/3 mo ($16/mo reg.)",
+          "6,000 emails/mo (12x ref.)",
+          "Passing 250 contacts or 500 emails (SMS separate)"
+        ]
+      ]
+    },
+    {
+      "title": "Table 4: Decision Matrix by Send Cadence (Software Budgeting Guide)",
+      "headers": [
+        "Sender Profile",
+        "Typical Cadence (f)",
+        "Usually Favored Model",
+        "2026 Verified Shortlist to Quote",
+        "Critical Budget Check"
+      ],
+      "rows": [
+        [
+          "Quarterly / monthly digest with large archive",
+          "0.3x – 2x per month",
+          "Send-volume or pay-per-send",
+          "Brevo, Mailjet Essential+, Mailcoach",
+          "Confirm unlimited contacts tier; exclude dormant bounces"
+        ],
+        [
+          "Biweekly creator newsletter (growth stage)",
+          "2x – 4x per month",
+          "Compare send-tier vs low-cost sub-tier",
+          "EmailOctopus, Sender, Moosend, Mailcoach, Flodesk",
+          "Check annual savings (10%–25%) and nonprofit discounts"
+        ],
+        [
+          "Weekly newsletter or lean SaaS onboarding",
+          "4x – 8x per month",
+          "Active-user, flat unlimited, or sub-tier",
+          "Bento, Loops, Flodesk, Ghost(Pro), GetResponse",
+          "Match CMS, event tracking, and membership needs"
+        ],
+        [
+          "Ecommerce promos + automated flows",
+          "8x – 15x per month",
+          "Subscriber-tier (unlimited or high cap) + SMS line",
+          "Klaviyo, Omnisend, Drip, ActiveCampaign",
+          "Quote SMS separately; verify 10x/12x cap and seat count"
+        ],
+        [
+          "Daily weekday publication",
+          "20x+ per month",
+          "Flat unlimited, unlimited sub-tier, or OSS",
+          "Flodesk, beehiiv, GetResponse, listmonk, Keila",
+          "Avoid 10x/12x caps; price hosting + SMTP for OSS"
+        ]
+      ]
+    }
+  ],
+  "caseStudy": {
+    "title": "Crossover Case Study: Same 25,000-Subscriber List at Two Different Cadences",
+    "summary": "Consider a publisher holding 25,000 active, opted-in subscribers. The only variable that changes is send frequency: Scenario A sends 2 digests per month (50,000 emails/mo), while Scenario B sends 20 weekday issues per month (500,000 emails/mo). Only exact published 2026-12-20 formulas are calculated below; non-formula vendors require live quotes.",
+    "steps": [
+      "Scenario A — Low-Frequency Digest (25,000 contacts × 2 sends/mo = 50,000 emails/mo): Mailcoach built-in costs exactly $105.99/mo ($9.99 + 48,000 × $0.002). Mailcoach BYO software-only costs $57.99/mo ($9.99 + 48,000 × $0.001) before adding external SMTP relay fees. Bento costs $229.00/mo ($29 + 20,000 × $0.01). Flodesk flat rate costs $38.00/mo annual ($46.00/mo monthly) if its simpler feature set fits. Result: pay-per-send (Mailcoach) beats active-user unlimited (Bento) by $123.01/mo built-in.",
+      "Scenario B — Daily Weekday Publication (25,000 contacts × 20 sends/mo = 500,000 emails/mo): Mailcoach built-in surges to exactly $1,005.99/mo ($9.99 + 498,000 × $0.002)—nearly a 10x increase without adding a single reader! Mailcoach BYO software-only hits $507.99/mo before external SMTP costs. Meanwhile, Bento remains unchanged at $229.00/mo (unlimited marketing sends), and Flodesk remains $38.00/mo annual ($46.00/mo monthly). Result: the exact winner flips completely from Mailcoach to Bento (saving $776.99/mo vs Mailcoach built-in) or Flodesk.",
+      "What about Brevo, Mailchimp, Klaviyo, or ActiveCampaign at 25,000 contacts? Because exact 25,000-contact and 500,000-email tiers are not published in our verified base dataset, request written quotes for both Scenario A and Scenario B—and never estimate those tiers by multiplying their 500-contact entry rates.",
+      "What about self-hosted open-source? At 500,000 emails/mo, listmonk or Keila ($0 license) becomes worth evaluating if the team already operates cloud servers and wants to compare VPS + external SMTP relay + maintenance hours directly against Bento's $229/mo software invoice.",
+      "Before signing: validate taxes, SMS credits, dedicated IPs, deliverability add-ons, and overage behavior in a written quote, because those items sit outside every software-only number above."
+    ]
+  },
+  "faqs": [
+    {
+      "q": "What is the exact formula to find the crossover between subscriber tiers and pay-per-send?",
+      "a": "Write out both monthly software bills as equations in list size N and total monthly emails E (where E = N × f, and f is sends per contact per month). Solve for f where Monthly_Sub_Tier(N) = Monthly_Send_Fee(E). For example, Bento equals Mailcoach built-in at roughly 3.65 to 4.73 sends per user per month between 10,000 and 100,000 active users."
+    },
+    {
+      "q": "Does a high send-cap multiplier like 10x or 12x protect me if I email daily?",
+      "a": "No. Daily weekday sending produces 20 to 22 emails per subscriber each month, and full-week daily sending hits 30. That immediately exceeds 10x, 12x, and 15x caps (such as Klaviyo, Mailchimp, Omnisend, AWeber, ActiveCampaign, or Elastic Email at base), potentially forcing an upgrade purely for send volume rather than list size."
+    },
+    {
+      "q": "Why does Mailcoach BYO look so cheap on crossover tables?",
+      "a": "Mailcoach's exact published formula cuts its overage rate from $0.002 to $0.001 per extra email when you bring your own SMTP provider. That figure excludes your third-party SMTP invoice, bounce/reputation monitoring, and any dedicated IP rental. Add those exact external costs before comparing BYO directly to all-in platforms like Bento, Brevo, or Flodesk."
+    },
+    {
+      "q": "Can I keep inactive subscribers without paying extra on send-volume platforms?",
+      "a": "Yes, on qualifying unlimited-contact plans such as Brevo Starter/Standard/Pro, Mailjet Essential/Premium, or Mailcoach. Note that Mailjet Starter ($8.10/mo, 8,000 emails) still caps contacts at 2,000. Even when storage is free, avoid repeatedly blasting unengaged records so sender reputation stays healthy."
+    },
+    {
+      "q": "What if my send volume spikes only during Q4 holiday promotions?",
+      "a": "Compare an annual subscriber commitment against paying monthly send-volume or overage rates during peak months. Also check whether your chosen vendor automatically locks you into a higher tier for the remainder of the year after a single high-volume promo month."
+    },
+    {
+      "q": "Why should I clean my list before comparing vendor quotes?",
+      "a": "Requesting quotes for 50,000 contacts when 15,000 are bounced or chronically inactive overstates subscriber-tier pricing unnecessarily and distorts your crossover math. Run quote comparisons using two numbers: your raw database size and your cleaned active audience."
+    },
+    {
+      "q": "Do these crossover calculations include taxes, SMS, or self-hosting labor?",
+      "a": "No. Every USD number here covers published software fees only as verified on 2026-12-20, intended strictly for internal budgeting. Sales tax, VAT, SMS credits, dedicated IPs, deliverability services, external SMTP relays, and engineering labor are excluded. Written vendor quotes always govern."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Klaviyo Pricing",
+      "url": "https://www.klaviyo.com/pricing"
+    },
+    {
+      "label": "Mailchimp Marketing Pricing",
+      "url": "https://mailchimp.com/pricing/marketing/"
+    },
+    {
+      "label": "MailerLite Pricing",
+      "url": "https://www.mailerlite.com/pricing"
+    },
+    {
+      "label": "Brevo Pricing",
+      "url": "https://www.brevo.com/pricing/"
+    },
+    {
+      "label": "EmailOctopus Pricing",
+      "url": "https://emailoctopus.com/pricing"
+    },
+    {
+      "label": "beehiiv Pricing",
+      "url": "https://www.beehiiv.com/pricing"
+    },
+    {
+      "label": "ActiveCampaign Pricing",
+      "url": "https://www.activecampaign.com/pricing"
+    },
+    {
+      "label": "Omnisend Pricing",
+      "url": "https://www.omnisend.com/pricing"
+    },
+    {
+      "label": "AWeber Pricing",
+      "url": "https://www.aweber.com/pricing.htm"
+    },
+    {
+      "label": "GetResponse Pricing",
+      "url": "https://www.getresponse.com/pricing"
+    },
+    {
+      "label": "Moosend Pricing",
+      "url": "https://moosend.com/pricing/"
+    },
+    {
+      "label": "Sender Pricing",
+      "url": "https://www.sender.net/pricing/"
+    },
+    {
+      "label": "Loops Pricing",
+      "url": "https://loops.so/pricing"
+    },
+    {
+      "label": "Drip Pricing",
+      "url": "https://www.drip.com/pricing"
+    },
+    {
+      "label": "Bento Pricing",
+      "url": "https://bentonow.com/pricing"
+    },
+    {
+      "label": "Ghost(Pro) Pricing",
+      "url": "https://ghost.org/pricing/"
+    },
+    {
+      "label": "Flodesk Pricing",
+      "url": "https://flodesk.com/pricing"
+    },
+    {
+      "label": "Mailjet Pricing",
+      "url": "https://www.mailjet.com/pricing/"
+    },
+    {
+      "label": "Elastic Email Pricing",
+      "url": "https://elasticemail.com/pricing"
+    },
+    {
+      "label": "Mailcoach Pricing",
+      "url": "https://www.mailcoach.app/pricing"
+    },
+    {
+      "label": "listmonk Official Site",
+      "url": "https://listmonk.app/"
+    },
+    {
+      "label": "Keila Official Site",
+      "url": "https://www.keila.io/"
+    },
+    {
+      "label": "Dittofeed Official Site",
+      "url": "https://www.dittofeed.com/"
+    }
+  ]
+}
