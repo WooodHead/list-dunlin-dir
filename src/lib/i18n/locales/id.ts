@@ -82,7 +82,7 @@ export default {
   tierFreeF3: "Rumus langsung jumlah pelanggan & kirim",
   tierProTag: "Buku kerja lengkap ($12)",
   tierProSub: "Sekali bayar",
-  tierProBtn: "Beli buku kerja · Google",
+  tierProBtn: "Beli buku kerja",
   tierProDownloadBtn: "Unduh buku lengkap (.xlsx)",
   tierProF1: "Semua alat terverifikasi dan tingkat harga terkini",
   tierProF2: "Rumus skala 1k hingga 200k pelanggan",

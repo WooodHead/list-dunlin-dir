@@ -82,7 +82,7 @@ export default {
   tierFreeF3: "Directe formules voor abonnees en verzending",
   tierProTag: "Volledige werkmap ($12)",
   tierProSub: "Eenmalige aankoop",
-  tierProBtn: "Koop werkmap · Google",
+  tierProBtn: "Koop werkmap",
   tierProDownloadBtn: "Download volledige werkmap (.xlsx)",
   tierProF1: "Alle geverifieerde tools en actuele staffels",
   tierProF2: "Groeiformules van 1k tot 200k abonnees",

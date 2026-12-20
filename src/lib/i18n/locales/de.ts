@@ -82,7 +82,7 @@ export default {
   tierFreeF3: "Dynamische Formeln für Abonnenten & Versand",
   tierProTag: "Vollversion ($12)",
   tierProSub: "Einmalzahlung",
-  tierProBtn: "Mappe kaufen · Google",
+  tierProBtn: "Mappe kaufen",
   tierProDownloadBtn: "Vollversion laden (.xlsx)",
   tierProF1: "Alle geprüften Tools und aktuellen Preisstufen",
   tierProF2: "Skalierungsformeln für 1k bis 200k Abonnenten",

@@ -82,7 +82,7 @@ export default {
   tierFreeF3: "Formule dinamiche per iscritti e invii",
   tierProTag: "Cartella completa ($12)",
   tierProSub: "Acquisto singolo",
-  tierProBtn: "Acquista · Google",
+  tierProBtn: "Acquista",
   tierProDownloadBtn: "Scarica cartella completa (.xlsx)",
   tierProF1: "Tutti gli strumenti verificati e le fasce attuali",
   tierProF2: "Formule di scala da 1k a 200k iscritti",

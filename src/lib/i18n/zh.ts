@@ -82,7 +82,7 @@ export const zhLabels: LabelDict = {
   tierFreeF3: "自带人数与发信量动态公式",
   tierProTag: "完整工作簿（12 美元）",
   tierProSub: "一次买断",
-  tierProBtn: "购买完整版 · Google",
+  tierProBtn: "购买完整版",
   tierProDownloadBtn: "下载完整工作簿 (.xlsx)",
   tierProF1: "完整收录已核验工具与分档报价",
   tierProF2: "支持 1 千至 20 万订阅人数动态测算",

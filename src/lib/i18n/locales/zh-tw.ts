@@ -82,7 +82,7 @@ export default {
   tierFreeF3: "內建動態訂閱人數與發信量公式",
   tierProTag: "完整工作簿 ($12)",
   tierProSub: "單次購買",
-  tierProBtn: "購買工作簿 · Google",
+  tierProBtn: "購買工作簿",
   tierProDownloadBtn: "下載完整工作簿 (.xlsx)",
   tierProF1: "收錄全部已核實工具與即時價格級距",
   tierProF2: "1k 至 200k 訂閱人數擴容計算公式",

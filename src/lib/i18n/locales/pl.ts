@@ -82,7 +82,7 @@ export default {
   tierFreeF3: "Dynamiczne formuły subskrybentów i wysyłek",
   tierProTag: "Pełny skoroszyt ($12)",
   tierProSub: "Zakup jednorazowy",
-  tierProBtn: "Kup skoroszyt · Google",
+  tierProBtn: "Kup skoroszyt",
   tierProDownloadBtn: "Pobierz pełny skoroszyt (.xlsx)",
   tierProF1: "Wszystkie sprawdzone narzędzia i aktualne progi",
   tierProF2: "Formuły skalowania od 1k do 200k subskrybentów",

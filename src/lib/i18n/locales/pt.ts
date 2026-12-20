@@ -82,7 +82,7 @@ export default {
   tierFreeF3: "Fórmulas dinâmicas de assinantes e envios",
   tierProTag: "Planilha completa ($12)",
   tierProSub: "Compra única",
-  tierProBtn: "Comprar planilha · Google",
+  tierProBtn: "Comprar planilha",
   tierProDownloadBtn: "Baixar planilha completa (.xlsx)",
   tierProF1: "Todas as ferramentas verificadas e faixas atualizadas",
   tierProF2: "Fórmulas de escala de 1k a 200k assinantes",

@@ -82,7 +82,7 @@ export default {
   tierFreeF3: "구독자 수·발송량 실시간 수식",
   tierProTag: "전체 워크북 ($12)",
   tierProSub: "일회성 구매",
-  tierProBtn: "워크북 구매 · Google",
+  tierProBtn: "워크북 구매",
   tierProDownloadBtn: "전체 워크북 다운로드 (.xlsx)",
   tierProF1: "검증된 전체 도구와 실시간 요금 구간",
   tierProF2: "1k~200k 구독자 확장 계산 수식",

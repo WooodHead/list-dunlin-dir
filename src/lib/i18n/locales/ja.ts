@@ -82,7 +82,7 @@ export default {
   tierFreeF3: "購読者数・配信通数に連動する計算式",
   tierProTag: "完全版ワークブック ($12)",
   tierProSub: "買い切り",
-  tierProBtn: "購入する · Google",
+  tierProBtn: "購入する",
   tierProDownloadBtn: "完全版をダウンロード (.xlsx)",
   tierProF1: "検証済み全ツールと最新の料金帯を収録",
   tierProF2: "1k〜200k 購読者数の拡張コスト計算式",

@@ -82,7 +82,7 @@ export default {
   tierFreeF3: "Canlı abone ve gönderim hacmi formülleri",
   tierProTag: "Tam çalışma kitabı ($12)",
   tierProSub: "Tek seferlik ödeme",
-  tierProBtn: "Çalışma kitabını al · Google",
+  tierProBtn: "Çalışma kitabını al",
   tierProDownloadBtn: "Tam kitabı indir (.xlsx)",
   tierProF1: "Tüm doğrulanmış araçlar ve güncel fiyat kademeleri",
   tierProF2: "1k ile 200k abone arası ölçekleme formülleri",

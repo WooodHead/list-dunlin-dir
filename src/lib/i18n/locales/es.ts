@@ -82,7 +82,7 @@ export default {
   tierFreeF3: "Fórmulas en vivo por suscriptores y envíos",
   tierProTag: "Libro completo ($12)",
   tierProSub: "Pago único",
-  tierProBtn: "Comprar libro · Google",
+  tierProBtn: "Comprar libro",
   tierProDownloadBtn: "Descargar libro completo (.xlsx)",
   tierProF1: "Todas las herramientas verificadas y tramos vigentes",
   tierProF2: "Fórmulas de escalado de 1k a 200k suscriptores",

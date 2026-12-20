@@ -82,7 +82,7 @@ export default {
   tierFreeF3: "Công thức động theo người đăng ký & lượng gửi",
   tierProTag: "Bảng tính đầy đủ ($12)",
   tierProSub: "Mua một lần",
-  tierProBtn: "Mua bảng tính · Google",
+  tierProBtn: "Mua bảng tính",
   tierProDownloadBtn: "Tải bản đầy đủ (.xlsx)",
   tierProF1: "Toàn bộ công cụ đã xác minh và bậc giá mới nhất",
   tierProF2: "Công thức mở rộng từ 1k đến 200k người đăng ký",

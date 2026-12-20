@@ -151,11 +151,8 @@ export function PricingPage({ locale }: { locale: SiteLocale }) {
     trackEvent("pricing_view", "pricing");
   }, []);
 
+  // 免前置登录直接发起结账
   const buyPro = async () => {
-    if (!account.loggedIn) {
-      window.location.href = loginHref(account.windseedOrigin, "/pricing", locale);
-      return;
-    }
     setBusy(true);
     setMsg("");
     trackEvent("checkout_started", "pro");
@@ -165,6 +162,8 @@ export function PricingPage({ locale }: { locale: SiteLocale }) {
       setBusy(false);
     }
   };
+
+  const zh = locale === "zh" || locale === "zh-tw";
 
   return (
     <main className="ld-wrap">
@@ -223,6 +222,17 @@ export function PricingPage({ locale }: { locale: SiteLocale }) {
         </div>
       </div>
 
+      {/* 未登录用户保留次级 Google 登录入口，便于已购用户恢复权限 */}
+      {!account.loggedIn && (
+        <p className="ld-mt" style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: 12 }}>
+          <span className="ld-muted">
+            {zh ? "已有 Pro？使用 Google 登录恢复权限。" : "Already own Pro? Sign in to restore access."}
+          </span>
+          <a href={loginHref(account.windseedOrigin, "/pricing", locale)} className="ld-btn-outline">
+            {t.googleSignIn}
+          </a>
+        </p>
+      )}
       {msg && <p className="ld-mt" role="alert" style={{ color: "#9f1239", fontWeight: 600 }}>{msg}</p>}
       <p className="ld-disclaimer">{t.detailDisclaimer}</p>
     </main>

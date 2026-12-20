@@ -80,7 +80,7 @@ export const enLabels = {
   tierFreeF3: "Live subscriber & send-volume formulas",
   tierProTag: "Full workbook ($12)",
   tierProSub: "One-time purchase",
-  tierProBtn: "Buy workbook · Google",
+  tierProBtn: "Buy workbook",
   tierProDownloadBtn: "Download full workbook (.xlsx)",
   tierProF1: "All verified tools and live pricing brackets",
   tierProF2: "1k to 200k subscriber scaling formulas",

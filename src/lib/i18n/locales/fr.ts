@@ -82,7 +82,7 @@ export default {
   tierFreeF3: "Formules dynamiques d’abonnés et d’envois",
   tierProTag: "Classeur complet ($12)",
   tierProSub: "Achat unique",
-  tierProBtn: "Acheter · Google",
+  tierProBtn: "Acheter",
   tierProDownloadBtn: "Télécharger le classeur complet (.xlsx)",
   tierProF1: "Tous les outils vérifiés et paliers en vigueur",
   tierProF2: "Formules de simulation de 1k à 200k abonnés",
