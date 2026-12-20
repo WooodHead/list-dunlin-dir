@@ -189,7 +189,7 @@ export function PricingPage({ locale }: { locale: SiteLocale }) {
 
         <div className="ld-tier ld-tier-pro">
           <span className="ld-tier-tag">{t.tierProTag}</span>
-          <div className="ld-tier-price ld-mono">$19</div>
+          <div className="ld-tier-price ld-mono">$12</div>
           <span className="ld-muted">{t.tierProSub}</span>
           <ul>
             <li>{t.tierProF1}</li>
@@ -210,7 +210,7 @@ export function PricingPage({ locale }: { locale: SiteLocale }) {
 
         <div className="ld-tier">
           <span className="ld-tier-tag">{t.tierVendorTag}</span>
-          <div className="ld-tier-price ld-mono">$34</div>
+          <div className="ld-tier-price ld-mono">$29</div>
           <span className="ld-muted">{t.tierVendorSub}</span>
           <ul>
             <li>{t.tierVendorF1}</li>
@@ -468,7 +468,7 @@ export function PolicyPage({ locale, kind }: { locale: SiteLocale; kind: "privac
       ? "ListDunlin stores account sessions only when you choose to sign in with Google via Windseed. Anonymous product telemetry excludes personal emails, cookies across domains, and full query strings."
       : kind === "terms"
         ? "All ESP pricing estimates shown on ListDunlin are for internal software budgeting only. They do not constitute legal advice, compliance certification, or binding vendor quotes. Written vendor quotes always govern."
-        : "One-time workbook purchases ($19) and vendor priority review fees ($34) are processed by Dodo Payments. If a digital file is corrupted or inaccessible and support cannot fix it within 7 days, contact support for a full refund.";
+        : "One-time workbook purchases ($12) and vendor priority review fees ($29) are processed by Dodo Payments. If a digital file is corrupted or inaccessible and support cannot fix it within 7 days, contact support for a full refund.";
   return (
     <main className="ld-wrap" style={{ maxWidth: 760 }}>
       <Link to="/" className="ld-back">← {t.back}</Link>
