@@ -145,21 +145,28 @@ export function PricingPage({ locale }: { locale: SiteLocale }) {
   const t = labels(locale);
   const { account, startCheckout } = useAccount();
   const [msg, setMsg] = useState("");
-  const [busy, setBusy] = useState(false);
+  const [busyPlan, setBusyPlan] = useState<"pro" | "featured" | null>(null);
+
+  // 与线上账户目录精确一致：Pro $12 享 75 折 -> $9；Featured $29 享 7 折 -> $20.30
+  const proRegular = 12;
+  const proSale = "9";
+  const featuredRegular = 29;
+  const featuredSale = "20.30";
+  const allAccessUrl = "https://windseed.app/pricing?from=list-dunlin-dir";
 
   useEffect(() => {
     trackEvent("pricing_view", "pricing");
   }, []);
 
-  // 免前置登录直接发起结账
-  const buyPro = async () => {
-    setBusy(true);
+  // 免前置登录直接发起收银台结账
+  const handleBuy = async (plan: "pro" | "featured") => {
+    setBusyPlan(plan);
     setMsg("");
-    trackEvent("checkout_started", "pro");
-    const res = await startCheckout("pro");
+    trackEvent("checkout_started", plan);
+    const res = await startCheckout(plan);
     if (!res.ok) {
       setMsg(res.error ?? "Checkout unavailable right now.");
-      setBusy(false);
+      setBusyPlan(null);
     }
   };
 
@@ -171,69 +178,148 @@ export function PricingPage({ locale }: { locale: SiteLocale }) {
       <h1 style={{ margin: "0 0 8px", fontSize: "clamp(28px,3.6vw,42px)" }}>{t.pricingTitle}</h1>
       <p className="ld-lead">{t.pricingSub}</p>
 
+      {/* 未登录用户保留次级 Google 登录入口，便于已购用户恢复权限 */}
+      {!account.loggedIn && (
+        <section className="ld-signin-strip">
+          <span>
+            {zh
+              ? "已有 Pro？使用 Google 登录恢复下载权限；新买家可直接免登录结账。"
+              : "Already own Pro? Sign in with Google to restore access. New buyers can check out directly below."}
+          </span>
+          <a href={loginHref(account.windseedOrigin, "/pricing", locale)} className="ld-btn-outline" style={{ whiteSpace: "nowrap" }}>
+            {t.googleSignIn}
+          </a>
+        </section>
+      )}
+
       <div className="ld-pricing-grid">
         <div className="ld-tier">
-          <span className="ld-tier-tag">{t.tierFreeTag}</span>
-          <div className="ld-tier-price ld-mono">$0</div>
-          <span className="ld-muted">{t.tierFreeSub}</span>
+          <div className="ld-tier-head">
+            <span className="ld-tier-tag">{t.tierFreeTag}</span>
+          </div>
+          <div className="ld-price-row">
+            <div className="ld-tier-price ld-mono">$0</div>
+          </div>
+          <p className="ld-tier-sub">{t.tierFreeSub}</p>
           <ul>
             <li>{t.tierFreeF1}</li>
             <li>{t.tierFreeF2}</li>
             <li>{t.tierFreeF3}</li>
           </ul>
-          <a href="/api/export/sample" className="ld-btn-outline" onClick={() => trackEvent("sample_download", "pricing")}>
-            {t.tierFreeBtn}
-          </a>
+          <div className="ld-tier-foot">
+            <a href="/api/export/sample" className="ld-btn-outline" onClick={() => trackEvent("sample_download", "pricing")}>
+              {t.tierFreeBtn}
+            </a>
+          </div>
         </div>
 
+        {/* Pro 套餐：$12 划线 -> $9（WELCOME25 自动套用 75 折） */}
         <div className="ld-tier ld-tier-pro">
-          <span className="ld-tier-tag">{t.tierProTag}</span>
-          <div className="ld-tier-price ld-mono">$12</div>
-          <span className="ld-muted">{t.tierProSub}</span>
+          <div className="ld-tier-head">
+            <span className="ld-tier-tag">{zh ? "Pro 完整工作簿" : "Pro Workbook"}</span>
+            <span className="ld-promo-pill ld-mono">WELCOME25 · 25% OFF</span>
+          </div>
+          <div className="ld-price-row">
+            <div className="ld-tier-price ld-mono">${proSale}</div>
+            <span className="ld-tier-strike ld-mono">${proRegular}</span>
+          </div>
+          <p className="ld-tier-sub">
+            {zh
+              ? "一次买断 · 自动套用 WELCOME25 · 免登录直达收银台"
+              : "One-time · WELCOME25 auto-applied · No sign-in needed before checkout"}
+          </p>
           <ul>
             <li>{t.tierProF1}</li>
             <li>{t.tierProF2}</li>
             <li>{t.tierProF3}</li>
             <li>{t.tierProF4}</li>
           </ul>
-          {account.active ? (
-            <a href="/api/export/workbook" className="ld-btn-primary" onClick={() => trackEvent("export_download", "pro")}>
-              {t.tierProDownloadBtn}
-            </a>
-          ) : (
-            <button type="button" className="ld-btn-primary" disabled={busy} onClick={buyPro}>
-              {t.tierProBtn}
-            </button>
-          )}
+          <div className="ld-tier-foot">
+            {account.active ? (
+              <a href="/api/export/workbook" className="ld-btn-primary" onClick={() => trackEvent("export_download", "pro")}>
+                {t.tierProDownloadBtn}
+              </a>
+            ) : (
+              <button type="button" className="ld-btn-primary" disabled={busyPlan === "pro"} onClick={() => handleBuy("pro")}>
+                {busyPlan === "pro"
+                  ? (zh ? "正在前往结账..." : "Opening checkout...")
+                  : (zh ? `买断 Pro 工作簿 ($${proSale})` : `Unlock Pro — $${proSale}`)}
+              </button>
+            )}
+            <p className="ld-tier-guarantee">
+              {zh
+                ? "14 天全额退款保障 · 免登录即付"
+                : "14-day refund guarantee · No sign-in needed before checkout"}
+            </p>
+          </div>
         </div>
 
+        {/* 厂商优先精选：$29 划线 -> $20.30（FOUNDER30 自动套用 7 折） */}
         <div className="ld-tier">
-          <span className="ld-tier-tag">{t.tierVendorTag}</span>
-          <div className="ld-tier-price ld-mono">$29</div>
-          <span className="ld-muted">{t.tierVendorSub}</span>
+          <div className="ld-tier-head">
+            <span className="ld-tier-tag">{zh ? "厂商优先精选" : "Featured Listing"}</span>
+            <span className="ld-promo-pill ld-mono">FOUNDER30 · 30% OFF</span>
+          </div>
+          <div className="ld-price-row">
+            <div className="ld-tier-price ld-mono">${featuredSale}</div>
+            <span className="ld-tier-strike ld-mono">${featuredRegular}</span>
+          </div>
+          <p className="ld-tier-sub">
+            {zh
+              ? "一次买断 · 自动套用 FOUNDER30 · 免登录直接付款"
+              : "One-time · FOUNDER30 auto-applied · No sign-in needed before checkout"}
+          </p>
           <ul>
             <li>{t.tierVendorF1}</li>
             <li>{t.tierVendorF2}</li>
             <li>{t.tierVendorF3}</li>
           </ul>
-          <Link to="/$" params={{ _splat: "submit" }} className="ld-btn-outline">
-            {t.tierVendorBtn}
-          </Link>
+          <div className="ld-tier-foot">
+            {account.featuredActive ? (
+              <Link to="/$" params={{ _splat: "submit" }} className="ld-btn-outline">
+                {zh ? "已购优先精选 · 提交产品" : "Featured Active · Submit Tool"}
+              </Link>
+            ) : (
+              <button type="button" className="ld-btn-outline" disabled={busyPlan === "featured"} onClick={() => handleBuy("featured")}>
+                {busyPlan === "featured"
+                  ? (zh ? "正在前往结账..." : "Opening checkout...")
+                  : (zh ? `开通优先精选 ($${featuredSale})` : `Get Featured — $${featuredSale}`)}
+              </button>
+            )}
+            <p className="ld-tier-guarantee">
+              {zh
+                ? "14 天全额退款保障 · 48 小时 B2B 加急审核"
+                : "14-day refund guarantee · 48-hour priority B2B review"}
+            </p>
+          </div>
         </div>
       </div>
 
-      {/* 未登录用户保留次级 Google 登录入口，便于已购用户恢复权限 */}
-      {!account.loggedIn && (
-        <p className="ld-mt" style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: 12 }}>
-          <span className="ld-muted">
-            {zh ? "已有 Pro？使用 Google 登录恢复权限。" : "Already own Pro? Sign in to restore access."}
-          </span>
-          <a href={loginHref(account.windseedOrigin, "/pricing", locale)} className="ld-btn-outline">
-            {t.googleSignIn}
-          </a>
-        </p>
-      )}
       {msg && <p className="ld-mt" role="alert" style={{ color: "#9f1239", fontWeight: 600 }}>{msg}</p>}
+
+      {/* 无边框纯底色 WindSeed 全站会员横幅 */}
+      <section className="ld-allaccess">
+        <div className="ld-allaccess-copy">
+          <div className="ld-tier-head" style={{ justifyContent: "flex-start" }}>
+            <span className="ld-tier-tag">{zh ? "WindSeed 全站通用会员" : "WindSeed All-Access Membership"}</span>
+            <span className="ld-promo-pill ld-mono">{zh ? "省 57% · WELCOME25" : "Save 57% · WELCOME25"}</span>
+          </div>
+          <h2>
+            {zh
+              ? "WindSeed All-Access Membership — $6.19/mo（年付结账套用 WELCOME25）"
+              : "WindSeed All-Access Membership — $6.19/mo billed yearly with WELCOME25"}
+          </h2>
+          <p>
+            {zh
+              ? "原价 $99/yr · 省 57% · 一次解锁 128 款总价值 $2,548 的 Pro 产品，包含 ListDunlin Pro 及全线比价目录与商务工具。"
+              : "$99/yr regular · Save 57% · unlocks 128 Pro products worth $2,548, including ListDunlin Pro and every WindSeed procurement directory."}
+          </p>
+        </div>
+        <a href={allAccessUrl} target="_blank" rel="noopener noreferrer" className="ld-btn-primary" style={{ whiteSpace: "nowrap" }}>
+          {zh ? "查看全站会员 ($6.19/mo)" : "Get All-Access — $6.19/mo"}
+        </a>
+      </section>
+
       <p className="ld-disclaimer">{t.detailDisclaimer}</p>
     </main>
   );
@@ -478,7 +564,7 @@ export function PolicyPage({ locale, kind }: { locale: SiteLocale; kind: "privac
       ? "ListDunlin stores account sessions only when you choose to sign in with Google via Windseed. Anonymous product telemetry excludes personal emails, cookies across domains, and full query strings."
       : kind === "terms"
         ? "All ESP pricing estimates shown on ListDunlin are for internal software budgeting only. They do not constitute legal advice, compliance certification, or binding vendor quotes. Written vendor quotes always govern."
-        : "One-time workbook purchases ($12) and vendor priority review fees ($29) are processed by Dodo Payments. If a digital file is corrupted or inaccessible and support cannot fix it within 7 days, contact support for a full refund.";
+        : "One-time workbook purchases ($12 regular, $9 with WELCOME25) and vendor priority review fees ($29 regular, $20.30 with FOUNDER30) are processed by Dodo Payments and covered by a 14-day refund guarantee if the file is defective or review has not started.";
   return (
     <main className="ld-wrap" style={{ maxWidth: 760 }}>
       <Link to="/" className="ld-back">← {t.back}</Link>

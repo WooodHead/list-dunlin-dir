@@ -97,7 +97,7 @@ export default {
   googleSignIn: "Continuer avec Google",
   signOut: "Se déconnecter",
   submitTitle: "Soumettre ou mettre à jour une plateforme emailing",
-  submitSub: "File standard gratuite ou revue prioritaire sous 48 h à $34.",
+  submitSub: "File standard gratuite ou revue prioritaire sous 48 h à $29.",
   submitName: "Nom du produit",
   submitWebsite: "Site officiel (HTTPS)",
   submitTopic: "Catégorie principale",
